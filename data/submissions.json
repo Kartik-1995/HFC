@@ -1,0 +1,15 @@
+{
+  "submissions": [
+    {
+      "id": "user_submitted_2105825f",
+      "url": "https://example.com/article",
+      "why_interesting": "Great take on X",
+      "submitted_at": "2026-02-27T22:35:34.650709Z",
+      "title": "https://example.com/article",
+      "summary": "Great take on X",
+      "domain": "Example",
+      "status": "pending"
+    }
+  ],
+  "updated_at": "2026-02-27T22:35:34.711217Z"
+}

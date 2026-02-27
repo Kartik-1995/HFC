@@ -1,0 +1,273 @@
+# ============================================================
+# ANT DESIGN — CURSOR RULES
+# UI Library: Ant Design v5 | Theme: Illustration Style
+# ============================================================
+
+
+# ────────────────────────────────────────────────────────────
+# 1. CORE PRINCIPLE
+# ────────────────────────────────────────────────────────────
+
+- This project uses Ant Design (antd) v5 as the ONLY UI component library.
+- Never install or use any other UI library (MUI, Chakra, shadcn, Tailwind components, etc.) unless explicitly instructed.
+- Never build a custom component if an Ant Design equivalent already exists.
+- Always refer to https://ant.design/components/overview for available components before creating anything from scratch.
+
+
+# ────────────────────────────────────────────────────────────
+# 2. IMPORTS
+# ────────────────────────────────────────────────────────────
+
+- Always import components from 'antd':
+  ✅ import { Button, Form, Table, Modal } from 'antd'
+  ❌ Do not use default imports or deep path imports like 'antd/lib/button'
+
+- Always import icons from '@ant-design/icons':
+  ✅ import { EditOutlined, DeleteOutlined } from '@ant-design/icons'
+  ❌ Never use emoji, inline SVGs, or other icon libraries as substitutes
+
+- Access theme tokens using:
+  ✅ const { token } = theme.useToken()
+  ❌ Never hardcode color hex values, font sizes, or spacing values
+
+
+# ────────────────────────────────────────────────────────────
+# 3. LAYOUT
+# ────────────────────────────────────────────────────────────
+
+- Use Layout, Header, Sider, Content, Footer for all page-level structure
+- Use Row and Col with appropriate `gutter` props for grid layouts
+- Use Space for gaps between inline elements — never use margin hacks
+- Use Flex component for flexbox-based arrangements
+- Use Divider to separate sections visually
+
+
+# ────────────────────────────────────────────────────────────
+# 4. FORMS
+# ────────────────────────────────────────────────────────────
+
+- ALL input-based UIs must use Form and Form.Item — no exceptions
+- Always use Form.useForm() to create and control form instances
+- Use built-in Form validation rules — do not write external validation logic
+- Use Input, Input.Password, InputNumber, Select, DatePicker, Checkbox,
+  Radio, Switch, Upload, Slider from antd — never use raw HTML input elements
+- For multi-step forms, use Steps alongside Form
+
+
+# ────────────────────────────────────────────────────────────
+# 5. TYPOGRAPHY
+# ────────────────────────────────────────────────────────────
+
+- Use Typography.Title, Typography.Text, Typography.Paragraph for all text
+- Never use raw h1–h6, p, span, or b tags for UI text
+- Use Typography.Link for inline links
+- Respect the type prop: type="secondary", type="success", type="danger", type="warning"
+
+
+# ────────────────────────────────────────────────────────────
+# 6. FEEDBACK & OVERLAYS
+# ────────────────────────────────────────────────────────────
+
+- Use Modal for all dialogs — never use browser alert() or confirm()
+- Use message API for brief toast-style feedback (success, error, loading)
+- Use notification for richer persistent alerts
+- Use Drawer for side panels and detail views
+- Use Popconfirm for all destructive actions (delete, remove, reset)
+- Use Spin for loading states on async operations
+- Use Skeleton for content placeholder loading states
+- Use Result for success/error/empty full-page states
+- Use Progress to show completion or async progress
+
+
+# ────────────────────────────────────────────────────────────
+# 7. DATA DISPLAY
+# ────────────────────────────────────────────────────────────
+
+- Use Table for all tabular data with typed `columns` and `dataSource` props
+- Always define column keys, titles, and dataIndex explicitly
+- Use List for vertical item lists
+- Use Card for grouped/contained content — prefer Card over raw divs
+- Use Descriptions for key-value detail views (e.g. user profiles, summaries)
+- Use Statistic for numeric highlights and KPI displays
+- Use Tag for labels, statuses, and categories
+- Use Badge for counts and notification indicators
+- Use Avatar for user/entity representations
+- Use Timeline for chronological data
+- Use Tree or TreeSelect for hierarchical data
+
+
+# ────────────────────────────────────────────────────────────
+# 8. NAVIGATION
+# ────────────────────────────────────────────────────────────
+
+- Use Menu for sidebars and top navigation
+- Use Breadcrumb for page hierarchy trails
+- Use Tabs for switching between views within a page
+- Use Pagination when displaying lists or tables with many records
+- Use Steps for multi-step flows or wizards
+- Use Anchor for in-page navigation on long pages
+
+
+# ────────────────────────────────────────────────────────────
+# 9. ILLUSTRATION STYLE THEME
+# ────────────────────────────────────────────────────────────
+
+- The app uses a custom "Illustration Style" theme.
+- This theme is defined in: src/theme/illustrationTheme.ts
+- It is applied globally via ConfigProvider at the app root in main.tsx or App.tsx.
+- NEVER override theme tokens inline or at the component level unless explicitly asked.
+
+The theme has these defining characteristics — always design with these in mind:
+  • Soft indigo as primary color (#6366f1)
+  • Rounded, friendly corners (borderRadius 12–16px)
+  • Pastel, airy background tones (#f5f3ff for layout, #ffffff for containers)
+  • Gentle box shadows — soft and low contrast, never harsh
+  • Generous whitespace and padding
+  • Clean, modern font (Inter or DM Sans)
+  • Smooth, subtle motion (0.2s transitions)
+
+When building any new component or page:
+  - Use soft, rounded containers — prefer Card with the theme's borderRadius
+  - Avoid hard edges, heavy outlines, or dense layouts
+  - Use pastel-toned Tags, Badges, and Alerts to stay consistent
+  - Choose "default" or "filled" button variants with the rounded token applied
+  - Keep data-heavy components (Tables, Lists) airy with generous row padding
+
+
+# ────────────────────────────────────────────────────────────
+# 10. THEME FILE — ALWAYS KEEP IN SYNC
+# ────────────────────────────────────────────────────────────
+
+# src/theme/illustrationTheme.ts should always contain:
+
+import { theme } from 'antd';
+
+export const illustrationTheme = {
+  algorithm: theme.defaultAlgorithm,
+  token: {
+    colorPrimary: '#6366f1',
+    colorSuccess: '#4ade80',
+    colorWarning: '#fb923c',
+    colorError: '#f87171',
+    colorInfo: '#60a5fa',
+
+    borderRadius: 12,
+    borderRadiusLG: 16,
+    borderRadiusSM: 8,
+
+    colorBgContainer: '#ffffff',
+    colorBgLayout: '#f5f3ff',
+    colorBgElevated: '#faf9ff',
+
+    fontFamily: "'Inter', 'DM Sans', sans-serif",
+    fontSize: 14,
+    fontSizeLG: 16,
+
+    colorBorder: '#e5e7eb',
+    colorBorderSecondary: '#f3f4f6',
+
+    padding: 16,
+    paddingLG: 24,
+
+    boxShadow: '0 4px 24px rgba(99, 102, 241, 0.08)',
+    boxShadowSecondary: '0 2px 12px rgba(0, 0, 0, 0.06)',
+
+    motionDurationMid: '0.2s',
+    motionDurationSlow: '0.3s',
+  },
+  components: {
+    Button: {
+      borderRadius: 10,
+      paddingInline: 20,
+      fontWeight: 500,
+      primaryShadow: '0 4px 12px rgba(99, 102, 241, 0.25)',
+    },
+    Card: {
+      borderRadius: 16,
+      boxShadow: '0 4px 24px rgba(99, 102, 241, 0.07)',
+      paddingLG: 24,
+    },
+    Input: {
+      borderRadius: 10,
+      paddingBlock: 8,
+    },
+    Select: {
+      borderRadius: 10,
+    },
+    Modal: {
+      borderRadius: 16,
+    },
+    Drawer: {
+      borderRadius: 16,
+    },
+    Table: {
+      borderRadius: 12,
+      headerBg: '#f5f3ff',
+    },
+    Form: {
+      itemMarginBottom: 20,
+    },
+    Menu: {
+      borderRadius: 10,
+      itemBorderRadius: 8,
+    },
+    Tag: {
+      borderRadius: 6,
+    },
+    Badge: {
+      borderRadius: 10,
+    },
+    Notification: {
+      borderRadius: 14,
+    },
+    Message: {
+      borderRadius: 10,
+    },
+  },
+};
+
+# App root must always wrap with ConfigProvider:
+#
+# import { ConfigProvider } from 'antd';
+# import { illustrationTheme } from './theme/illustrationTheme';
+#
+# <ConfigProvider theme={illustrationTheme}>
+#   <App />
+# </ConfigProvider>
+
+
+# ────────────────────────────────────────────────────────────
+# 11. ACCESSING TOKENS IN CUSTOM STYLES
+# ────────────────────────────────────────────────────────────
+
+- When you need to write any custom styles, always access tokens this way:
+
+  const { token } = theme.useToken();
+
+  Then use:
+    token.colorPrimary        → primary brand color
+    token.borderRadius        → standard border radius
+    token.colorBgContainer    → container background
+    token.colorText           → primary text color
+    token.paddingLG           → large padding value
+    token.boxShadow           → standard shadow
+
+- Use inline styles or CSS-in-JS (styled-components / emotion) with tokens.
+- Never hardcode #hex values, px sizes, or font names outside the theme file.
+
+
+# ────────────────────────────────────────────────────────────
+# 12. ANTI-PATTERNS — NEVER DO THESE
+# ────────────────────────────────────────────────────────────
+
+❌ Do not use raw HTML elements (div, span, p, h1, input) when antd has an equivalent
+❌ Do not use browser alert(), confirm(), or prompt()
+❌ Do not hardcode colors, font sizes, or spacing values
+❌ Do not override antd component styles with !important
+❌ Do not use className-based style overrides unless there is absolutely no token equivalent
+❌ Do not install any other UI library without explicit instruction
+❌ Do not use deprecated antd v4 APIs:
+    - Use `open` not `visible` on Modal/Drawer
+    - Use `variant` not `bordered` on Input
+    - Use `color` not `type` on new Badge/Tag APIs where applicable
+    - Use `popupRender` not `dropdownRender` where migrated

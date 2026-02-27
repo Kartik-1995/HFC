@@ -1,0 +1,4 @@
+[
+  {"name":"Example Podcast","feed_url":"https://example.com/podcast/feed.xml","domain":"AI News","topic_keywords":["AI","podcast"]},
+  {"name":"Nature Podcast","feed_url":"https://feeds.acast.com/public/shows/nature","domain":"Science","topic_keywords":["science","research","nature"]}
+]

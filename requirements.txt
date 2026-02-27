@@ -1,0 +1,18 @@
+# HFC Research Intelligence Engine — dependencies
+# Python 3.10+
+
+# Optional: for RSS/arXiv date parsing
+python-dateutil>=2.8.2
+
+# Optional: for production Slack posting
+# slack-sdk>=3.21.0
+
+# API server for Review UI
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# No other required deps for v1 (stdlib xml.etree, urllib used for arXiv/RSS)
+
+# Optional: for JS-rendered listing pages (e.g. Scale Research). Set USE_PLAYWRIGHT_FOR_PAGES=1.
+# playwright>=1.40.0
+# Then: playwright install chromium

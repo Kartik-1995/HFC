@@ -1,0 +1,117 @@
+[
+  {
+    "content_id": "2602.22239v1",
+    "title": "VAE-MS: An Asymmetric Variational Autoencoder for Mutational Signature Extraction",
+    "summary": "Mutational signature analysis has emerged as a powerful method for uncovering the underlying biological processes driving cancer development. However, the signature extraction process, typically performed using non-negative matrix factorization (NMF), often lacks reliability and clinical applicability. To address these limitations, several solutions have been introduced, including the use of neural networks to achieve more accurate estimates and probabilistic methods to better capture natural variation in the data. In this work, we introduce a Variational Autoencoder for Mutational Signatures (VAE-MS), a novel model that leverages both an asymmetric architecture and probabilistic methods for the extraction of mutational signatures. VAE-MS is compared to with three state-of-the-art models for mutational signature extraction: SigProfilerExtractor, the NMF-based gold standard; MUSE-XAE, an autoencoder that employs an asymmetric design without probabilistic components; and SigneR, a Bayesian NMF model, to illustrate the strength in combining a nonlinear extraction with a probabilistic model. In the ability to reconstruct input data and generalize to unseen data, models with probabilistic components (VAE-MS, SigneR) dramatically outperformed models without (SigProfilerExtractor, MUSE-XAE). The NMF-baed models (SigneR, SigProfilerExtractor) had the most accurate reconstructions in simulated data, while VAE-MS reconstructed more accurately on real cancer data. Upon evaluating the ability to extract signatures consistently, no model exhibited a clear advantage over the others. Software for VAE-MS is available at https://github.com/CLINDA-AAU/VAE-MS.",
+    "url": "https://arxiv.org/abs/2602.22239v1",
+    "domain": "Biology",
+    "source_id": "arxiv_q-bio_GN",
+    "source_name": "arXiv q-bio.GN",
+    "publication_type": "preprint",
+    "published_at": "2026-02-24T08:08:38+00:00",
+    "image_url": null,
+    "scores": {
+      "rigor": 4.5,
+      "cross_domain": 3.5,
+      "discussion_trigger": 3.0,
+      "novelty": 3.3999999999999995,
+      "weighted_total": 18.275
+    },
+    "why_interesting": "strong rigor \u2014 clear methods, evidence & limitations (4.5/5); cross-domain potential \u2014 sparks interest outside its field (3.5/5); discussion trigger \u2014 likely to generate substantive replies (3.0/5); novelty \u2014 new approach or first-of-kind (3.4/5)",
+    "user_why_interesting": null,
+    "status": "pending",
+    "above_threshold": true
+  },
+  {
+    "content_id": "2602.18637v1",
+    "title": "Online decoding of rat self-paced locomotion speed from EEG using recurrent neural networks",
+    "summary": "$\\textit{Objective.}$ Accurate neural decoding of locomotion holds promise for advancing rehabilitation, prosthetic control, and understanding neural correlates of action. Recent studies have demonstrated decoding of locomotion kinematics across species on motorized treadmills. However, efforts to decode locomotion speed in more natural contexts$-$where pace is self-selected rather than externally imposed$-$are scarce, generally achieve only modest accuracy, and require intracranial implants. Here, we aim to decode self-paced locomotion speed non-invasively and continuously using cortex-wide EEG recordings from rats. $\\textit{Approach.}$ We introduce an asynchronous brain$-$computer interface (BCI) that processes a stream of 32-electrode skull-surface EEG (0.01$-$45 Hz) to decode instantaneous speed from a non-motorized treadmill during self-paced locomotion in head-fixed rats. Using recurrent neural networks and a dataset of over 133 h of recordings, we trained decoders to map ongoing EEG activity to treadmill speed. $\\textit{Main results.}$ Our decoding achieves a correlation of 0.88 ($R^2$ = 0.78) for speed, primarily driven by visual cortex electrodes and low-frequency ($< 8$ Hz) oscillations. Moreover, pre-training on a single session permitted decoding on other sessions from the same rat, suggesting uniform neural signatures that generalize across sessions but fail to transfer across animals. Finally, we found that cortical states not only carry information about current speed, but also about future and past dynamics, extending up to 1000 ms. $\\textit{Significance.}$ These findings demonstrate that self-paced locomotion speed can be decoded accurately and continuously from non-invasive, cortex-wide EEG. Our approach provides a framework for developing high-performing, non-invasive BCI systems and contributes to understanding distributed neural representations of action dynamics.",
+    "url": "https://arxiv.org/abs/2602.18637v1",
+    "domain": "Neuroscience",
+    "source_id": "arxiv_q-bio_NC",
+    "source_name": "arXiv q-bio.NC",
+    "publication_type": "preprint",
+    "published_at": "2026-02-20T22:12:11+00:00",
+    "image_url": null,
+    "scores": {
+      "rigor": 4.0,
+      "cross_domain": 4.0,
+      "discussion_trigger": 3.3,
+      "novelty": 3.0999999999999996,
+      "weighted_total": 18.225
+    },
+    "why_interesting": "strong rigor \u2014 clear methods, evidence & limitations (4.0/5); cross-domain potential \u2014 sparks interest outside its field (4.0/5); discussion trigger \u2014 likely to generate substantive replies (3.3/5); novelty \u2014 new approach or first-of-kind (3.1/5)",
+    "user_why_interesting": null,
+    "status": "pending",
+    "above_threshold": true
+  },
+  {
+    "content_id": "2602.23199v1",
+    "title": "SC-Arena: A Natural Language Benchmark for Single-Cell Reasoning with Knowledge-Augmented Evaluation",
+    "summary": "Large language models (LLMs) are increasingly applied in scientific research, offering new capabilities for knowledge discovery and reasoning. In single-cell biology, however, evaluation practices for both general and specialized LLMs remain inadequate: existing benchmarks are fragmented across tasks, adopt formats such as multiple-choice classification that diverge from real-world usage, and rely on metrics lacking interpretability and biological grounding. We present SC-ARENA, a natural language evaluation framework tailored to single-cell foundation models. SC-ARENA formalizes a virtual cell abstraction that unifies evaluation targets by representing both intrinsic attributes and gene-level interactions. Within this paradigm, we define five natural language tasks (cell type annotation, captioning, generation, perturbation prediction, and scientific QA) that probe core reasoning capabilities in cellular biology. To overcome the limitations of brittle string-matching metrics, we introduce knowledge-augmented evaluation, which incorporates external ontologies, marker databases, and scientific literature to support biologically faithful and interpretable judgments. Experiments and analysis across both general-purpose and domain-specialized LLMs demonstrate that (i) under the Virtual Cell unified evaluation paradigm, current models achieve uneven performance on biologically complex tasks, particularly those demanding mechanistic or causal understanding; and (ii) our knowledge-augmented evaluation framework ensures biological correctness, provides interpretable, evidence-grounded rationales, and achieves high discriminative capacity, overcoming the brittleness and opacity of conventional metrics. SC-Arena thus provides a unified and interpretable framework for assessing LLMs in single-cell biology, pointing toward the development of biology-aligned, generalizable foundation models.",
+    "url": "https://arxiv.org/abs/2602.23199v1",
+    "domain": "ML",
+    "source_id": "arxiv_cs_AI",
+    "source_name": "arXiv cs.AI",
+    "publication_type": "preprint",
+    "published_at": "2026-02-26T16:50:28+00:00",
+    "image_url": null,
+    "scores": {
+      "rigor": 4.5,
+      "cross_domain": 3.5,
+      "discussion_trigger": 3.0,
+      "novelty": 3.0999999999999996,
+      "weighted_total": 18.174999999999997
+    },
+    "why_interesting": "strong rigor \u2014 clear methods, evidence & limitations (4.5/5); cross-domain potential \u2014 sparks interest outside its field (3.5/5); discussion trigger \u2014 likely to generate substantive replies (3.0/5); novelty \u2014 new approach or first-of-kind (3.1/5) [benchmark/SoTA]",
+    "user_why_interesting": null,
+    "status": "pending",
+    "above_threshold": true
+  },
+  {
+    "content_id": "2602.16626v1",
+    "title": "A Systematic Evaluation of Sample-Level Tokenization Strategies for MEG Foundation Models",
+    "summary": "Recent success in natural language processing has motivated growing interest in large-scale foundation models for neuroimaging data. Such models often require discretization of continuous neural time series data, a process referred to as 'tokenization'. However, the impact of different tokenization strategies for neural data is currently poorly understood. In this work, we present a systematic evaluation of sample-level tokenization strategies for transformer-based large neuroimaging models (LNMs) applied to magnetoencephalography (MEG) data. We compare learnable and non-learnable tokenizers by examining their signal reconstruction fidelity and their impact on subsequent foundation modeling performance (token prediction, biological plausibility of generated data, preservation of subject-specific information, and performance on downstream tasks). For the learnable tokenizer, we introduce a novel approach based on an autoencoder. Experiments were conducted on three publicly available MEG datasets spanning different acquisition sites, scanners, and experimental paradigms. Our results show that both learnable and non-learnable discretization schemes achieve high reconstruction accuracy and broadly comparable performance across most evaluation criteria, suggesting that simple fixed sample-level tokenization strategies can be used in the development of neural foundation models. The code is available at https://github.com/OHBA-analysis/Cho2026_Tokenizer.",
+    "url": "https://arxiv.org/abs/2602.16626v1",
+    "domain": "Neuroscience",
+    "source_id": "arxiv_q-bio_NC",
+    "source_name": "arXiv q-bio.NC",
+    "publication_type": "preprint",
+    "published_at": "2026-02-18T17:21:02+00:00",
+    "image_url": null,
+    "scores": {
+      "rigor": 4.0,
+      "cross_domain": 3.5,
+      "discussion_trigger": 3.3,
+      "novelty": 3.3999999999999995,
+      "weighted_total": 17.9
+    },
+    "why_interesting": "strong rigor \u2014 clear methods, evidence & limitations (4.0/5); cross-domain potential \u2014 sparks interest outside its field (3.5/5); discussion trigger \u2014 likely to generate substantive replies (3.3/5); novelty \u2014 new approach or first-of-kind (3.4/5)",
+    "user_why_interesting": null,
+    "status": "pending",
+    "above_threshold": true
+  },
+  {
+    "content_id": "2602.22865v1",
+    "title": "Effective QA-driven Annotation of Predicate-Argument Relations Across Languages",
+    "summary": "Explicit representations of predicate-argument relations form the basis of interpretable semantic analysis, supporting reasoning, generation, and evaluation. However, attaining such semantic structures requires costly annotation efforts and has remained largely confined to English. We leverage the Question-Answer driven Semantic Role Labeling (QA-SRL) framework -- a natural-language formulation of predicate-argument relations -- as the foundation for extending semantic annotation to new languages. To this end, we introduce a cross-linguistic projection approach that reuses an English QA-SRL parser within a constrained translation and word-alignment pipeline to automatically generate question-answer annotations aligned with target-language predicates. Applied to Hebrew, Russian, and French -- spanning diverse language families -- the method yields high-quality training data and fine-tuned, language-specific parsers that outperform strong multilingual LLM baselines (GPT-4o, LLaMA-Maverick). By leveraging QA-SRL as a transferable natural-language interface for semantics, our approach enables efficient and broadly accessible predicate-argument parsing across languages.",
+    "url": "https://arxiv.org/abs/2602.22865v1",
+    "domain": "NLP",
+    "source_id": "arxiv_cs_CL",
+    "source_name": "arXiv cs.CL",
+    "publication_type": "preprint",
+    "published_at": "2026-02-26T11:01:38+00:00",
+    "image_url": null,
+    "scores": {
+      "rigor": 4.0,
+      "cross_domain": 4.0,
+      "discussion_trigger": 3.0,
+      "novelty": 3.0999999999999996,
+      "weighted_total": 17.85
+    },
+    "why_interesting": "strong rigor \u2014 clear methods, evidence & limitations (4.0/5); cross-domain potential \u2014 sparks interest outside its field (4.0/5); discussion trigger \u2014 likely to generate substantive replies (3.0/5); novelty \u2014 new approach or first-of-kind (3.1/5)",
+    "user_why_interesting": null,
+    "status": "pending",
+    "above_threshold": true
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "items": [
+    {
+      "content_id": "2602.22239v1",
+      "domain": "Biology",
+      "url": "https://arxiv.org/abs/2602.22239v1",
+      "draft_header": "VAE-MS: An Asymmetric Variational Autoencoder for Mutational Signature Extraction",
+      "draft_summary": "Mutational signature analysis has emerged as a powerful method for uncovering the underlying biological processes driving cancer development. However, the signature extraction process, typically performed using non-negative matrix factorization (NMF), often lacks reliability and clinical applicability. To address these limitations, several solutions have been introduced, including the use of neural networks to achieve more accurate estimates and probabilistic methods to better capture natural variation in the data. In this work, we introduce a Variational Autoencoder for Mutational Signatures (VAE-MS), a novel model that leverages both an asymmetric architecture and probabilistic methods for the extraction of mutational signatures.",
+      "draft_tension": "The claim runs against some prior assumptions in the field.",
+      "draft_prompt": "Where do you stand on the main claim\u2014and what would need to change your mind?",
+      "category_tag": "[Biology]",
+      "status": "pending",
+      "created_at": "2026-02-27T21:38:14.833393",
+      "reviewed_at": null,
+      "rejection_reason": null,
+      "edited_text": null
+    },
+    {
+      "content_id": "2602.22239v1",
+      "domain": "Biology",
+      "url": "https://arxiv.org/abs/2602.22239v1",
+      "draft_header": "VAE-MS: An Asymmetric Variational Autoencoder for Mutational Signature Extraction",
+      "draft_summary": "Mutational signature analysis has emerged as a powerful method for uncovering the underlying biological processes driving cancer development. However, the signature extraction process, typically performed using non-negative matrix factorization (NMF), often lacks reliability and clinical applicability. To address these limitations, several solutions have been introduced, including the use of neural networks to achieve more accurate estimates and probabilistic methods to better capture natural variation in the data. In this work, we introduce a Variational Autoencoder for Mutational Signatures (VAE-MS), a novel model that leverages both an asymmetric architecture and probabilistic methods for the extraction of mutational signatures.",
+      "draft_tension": "The claim runs against some prior assumptions in the field.",
+      "draft_prompt": "Where do you stand on the main claim\u2014and what would need to change your mind?",
+      "category_tag": "[Biology]",
+      "status": "pending",
+      "created_at": "2026-02-27T21:53:34.251350",
+      "reviewed_at": null,
+      "rejection_reason": null,
+      "edited_text": null
+    },
+    {
+      "content_id": "2602.22239v1",
+      "domain": "Biology",
+      "url": "https://arxiv.org/abs/2602.22239v1",
+      "draft_header": "VAE-MS: An Asymmetric Variational Autoencoder for Mutational Signature Extraction",
+      "draft_summary": "Mutational signature analysis has emerged as a powerful method for uncovering the underlying biological processes driving cancer development. However, the signature extraction process, typically performed using non-negative matrix factorization (NMF), often lacks reliability and clinical applicability. To address these limitations, several solutions have been introduced, including the use of neural networks to achieve more accurate estimates and probabilistic methods to better capture natural variation in the data. In this work, we introduce a Variational Autoencoder for Mutational Signatures (VAE-MS), a novel model that leverages both an asymmetric architecture and probabilistic methods for the extraction of mutational signatures.",
+      "draft_tension": "The claim runs against some prior assumptions in the field.",
+      "draft_prompt": "Where do you stand on the main claim\u2014and what would need to change your mind?",
+      "category_tag": "[Biology]",
+      "status": "pending",
+      "created_at": "2026-02-27T21:53:41.368277",
+      "reviewed_at": null,
+      "rejection_reason": null,
+      "edited_text": null
+    },
+    {
+      "content_id": "2602.22239v1",
+      "domain": "Biology",
+      "url": "https://arxiv.org/abs/2602.22239v1",
+      "draft_header": "VAE-MS: An Asymmetric Variational Autoencoder for Mutational Signature Extraction",
+      "draft_summary": "Mutational signature analysis has emerged as a powerful method for uncovering the underlying biological processes driving cancer development. However, the signature extraction process, typically performed using non-negative matrix factorization (NMF), often lacks reliability and clinical applicability. To address these limitations, several solutions have been introduced, including the use of neural networks to achieve more accurate estimates and probabilistic methods to better capture natural variation in the data. In this work, we introduce a Variational Autoencoder for Mutational Signatures (VAE-MS), a novel model that leverages both an asymmetric architecture and probabilistic methods for the extraction of mutational signatures.",
+      "draft_tension": "The claim runs against some prior assumptions in the field.",
+      "draft_prompt": "Where do you stand on the main claim\u2014and what would need to change your mind?",
+      "category_tag": "[Biology]",
+      "status": "pending",
+      "created_at": "2026-02-27T21:53:51.450889",
+      "reviewed_at": null,
+      "rejection_reason": null,
+      "edited_text": null
+    },
+    {
+      "content_id": "https://huggingface.co/blog/ServiceNow-AI/apriel-h1https://huggingface.co/blog/ServiceNow-AI/apriel-h1",
+      "domain": "ML",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/apriel-h1",
+      "draft_header": "Apriel-H1: The Surprising Key to Distilling Efficient Reasoning Models",
+      "draft_summary": ".",
+      "draft_tension": "Raises the question of how generalizable the findings are and how they relate to prior work.",
+      "draft_prompt": "Where do you stand on the main claim\u2014and what would need to change your mind?",
+      "category_tag": "[ML]",
+      "status": "approved",
+      "created_at": "2026-02-27T23:26:28.857418",
+      "reviewed_at": "2026-02-27T23:26:28.857991",
+      "rejection_reason": null,
+      "edited_text": null
+    }
+  ],
+  "rejection_log": []
+}

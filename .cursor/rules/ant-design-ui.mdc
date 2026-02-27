@@ -1,0 +1,17 @@
+---
+description: Ant Design v5 UI — only antd, Illustration Style theme, no other UI libs
+globs: frontend/**/*.tsx, frontend/**/*.ts
+alwaysApply: false
+---
+
+# Ant Design — UI rules
+
+- Use **Ant Design (antd) v5** as the ONLY UI library. No MUI, Chakra, shadcn, or Tailwind component libs.
+- Import from `antd` and `@ant-design/icons` only. Use theme tokens via `theme.useToken()`; never hardcode colors/spacing.
+- **Layout**: Layout, Header, Content, Row/Col, Space, Flex, Divider.
+- **Forms**: Form + Form.Item for all inputs; use Input, Select, DatePicker, etc. from antd.
+- **Typography**: Typography.Title, Typography.Text, Typography.Paragraph — not raw h1/p/span.
+- **Feedback**: Modal (not alert/confirm), message, notification, Drawer, Spin, Result, Progress.
+- **Data**: Table (columns + dataSource), Card, Descriptions, Tag, Badge, List.
+- **Theme**: Illustration Style in `frontend/src/theme/illustrationTheme.ts` — soft indigo (#6366f1), rounded corners, pastel bg (#f5f3ff), applied via ConfigProvider. Do not override tokens inline.
+- **Anti-patterns**: No raw div/span/input when antd has equivalent; use `open` not `visible` on Modal/Drawer.

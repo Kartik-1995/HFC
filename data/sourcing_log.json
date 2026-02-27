@@ -1,0 +1,4515 @@
+{
+  "run_at": "2026-02-27T23:33:37.506353Z",
+  "sources": [
+    {
+      "id": "arxiv_cs_AI",
+      "name": "arXiv cs.AI",
+      "domain": "ML",
+      "publication_type": "preprint",
+      "source_type": "arXiv",
+      "location": "cs.AI"
+    },
+    {
+      "id": "arxiv_cs_LG",
+      "name": "arXiv cs.LG",
+      "domain": "ML",
+      "publication_type": "preprint",
+      "source_type": "arXiv",
+      "location": "cs.LG"
+    },
+    {
+      "id": "arxiv_cs_CL",
+      "name": "arXiv cs.CL",
+      "domain": "NLP",
+      "publication_type": "preprint",
+      "source_type": "arXiv",
+      "location": "cs.CL"
+    },
+    {
+      "id": "arxiv_q-bio_GN",
+      "name": "arXiv q-bio.GN",
+      "domain": "Biology",
+      "publication_type": "preprint",
+      "source_type": "arXiv",
+      "location": "q-bio.GN"
+    },
+    {
+      "id": "arxiv_q-bio_NC",
+      "name": "arXiv q-bio.NC",
+      "domain": "Neuroscience",
+      "publication_type": "preprint",
+      "source_type": "arXiv",
+      "location": "q-bio.NC"
+    },
+    {
+      "id": "arxiv_econ_EM",
+      "name": "arXiv econ.EM",
+      "domain": "Economics",
+      "publication_type": "preprint",
+      "source_type": "arXiv",
+      "location": "econ.EM"
+    },
+    {
+      "id": "arxiv_physics_soc-ph",
+      "name": "arXiv physics.soc-ph",
+      "domain": "Social",
+      "publication_type": "preprint",
+      "source_type": "arXiv",
+      "location": "physics.soc-ph"
+    },
+    {
+      "id": "blog_anthropic_news",
+      "name": "Anthropic News",
+      "domain": "AI News",
+      "publication_type": "blog",
+      "source_type": "RSS",
+      "location": "https://www.anthropic.com/news/rss.xml"
+    },
+    {
+      "id": "blog_hugging_face_blog",
+      "name": "Hugging Face Blog",
+      "domain": "ML",
+      "publication_type": "blog",
+      "source_type": "RSS",
+      "location": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "id": "blog_openai_blog",
+      "name": "OpenAI Blog",
+      "domain": "AI News",
+      "publication_type": "blog",
+      "source_type": "RSS",
+      "location": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "id": "blog_deepmind_blog",
+      "name": "DeepMind Blog",
+      "domain": "AI News",
+      "publication_type": "blog",
+      "source_type": "RSS",
+      "location": "https://deepmind.google/blog/rss.xml"
+    },
+    {
+      "id": "blog_venturebeat_ai",
+      "name": "VentureBeat AI",
+      "domain": "AI News",
+      "publication_type": "blog",
+      "source_type": "RSS",
+      "location": "https://venturebeat.com/category/ai/feed/"
+    },
+    {
+      "id": "blog_mit_technology_review",
+      "name": "MIT Technology Review",
+      "domain": "AI News",
+      "publication_type": "blog",
+      "source_type": "RSS",
+      "location": "https://www.technologyreview.com/feed/"
+    },
+    {
+      "id": "blog_arxiv_org_blog",
+      "name": "ArXiv.org blog",
+      "domain": "ML",
+      "publication_type": "blog",
+      "source_type": "RSS",
+      "location": "https://blog.arxiv.org/feed/"
+    },
+    {
+      "id": "blog_ai_newsletter__elvis",
+      "name": "AI Newsletter (elvis)",
+      "domain": "AI News",
+      "publication_type": "blog",
+      "source_type": "RSS",
+      "location": "https://nlp.elvissaravia.com/feed"
+    },
+    {
+      "id": "scale_research",
+      "name": "Scale AI Research",
+      "domain": "AI News",
+      "publication_type": "blog",
+      "source_type": "page",
+      "location": "https://scale.com/research"
+    },
+    {
+      "id": "lex_fridman_podcast",
+      "name": "Lex Fridman Podcast",
+      "domain": "Technology, AI, science, philosophy",
+      "publication_type": "podcast",
+      "source_type": "page",
+      "location": "https://lexfridman.com/podcast/"
+    },
+    {
+      "id": "twitter_ai_research",
+      "name": "Twitter: AI research",
+      "domain": "AI News",
+      "publication_type": "social",
+      "source_type": "Twitter",
+      "location": "AI research -is:retweet lang:en"
+    }
+  ],
+  "ingested": [
+    {
+      "id": "2602.23360v1",
+      "title": "Model Agreement via Anchoring",
+      "url": "https://arxiv.org/abs/2602.23360v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23359v1",
+      "title": "SeeThrough3D: Occlusion Aware 3D Control in Text-to-Image Generation",
+      "url": "https://arxiv.org/abs/2602.23359v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23353v1",
+      "title": "SOTAlign: Semi-Supervised Alignment of Unimodal Vision and Language Models via Optimal Transport",
+      "url": "https://arxiv.org/abs/2602.23353v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23349v1",
+      "title": "FlashOptim: Optimizers for Memory Efficient Training",
+      "url": "https://arxiv.org/abs/2602.23349v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23335v1",
+      "title": "Understanding Usage and Engagement in AI-Powered Scientific Research Tools: The Asta Interaction Dataset",
+      "url": "https://arxiv.org/abs/2602.23335v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23334v1",
+      "title": "Bitwise Systolic Array Architecture for Runtime-Reconfigurable Multi-precision Quantized Multiplication on Hardware Accelerators",
+      "url": "https://arxiv.org/abs/2602.23334v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23331v1",
+      "title": "Utilizing LLMs for Industrial Process Automation",
+      "url": "https://arxiv.org/abs/2602.23331v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23330v1",
+      "title": "Toward Expert Investment Teams:A Multi-Agent LLM System with Fine-Grained Trading Tasks",
+      "url": "https://arxiv.org/abs/2602.23330v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23329v1",
+      "title": "LLM Novice Uplift on Dual-Use, In Silico Biology Tasks",
+      "url": "https://arxiv.org/abs/2602.23329v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23318v1",
+      "title": "Generalized Rapid Action Value Estimation in Memory-Constrained Environments",
+      "url": "https://arxiv.org/abs/2602.23318v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23315v1",
+      "title": "Invariant Transformation and Resampling based Epistemic-Uncertainty Reduction",
+      "url": "https://arxiv.org/abs/2602.23315v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23312v1",
+      "title": "Evaluating Zero-Shot and One-Shot Adaptation of Small Language Models in Leader-Follower Interaction",
+      "url": "https://arxiv.org/abs/2602.23312v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23302v1",
+      "title": "The logic of KM belief update is contained in the logic of AGM belief revision",
+      "url": "https://arxiv.org/abs/2602.23302v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23296v1",
+      "title": "Conformalized Neural Networks for Federated Uncertainty Quantification under Dual Heterogeneity",
+      "url": "https://arxiv.org/abs/2602.23296v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23286v1",
+      "title": "SPARTA: Scalable and Principled Benchmark of Tree-Structured Multi-hop QA over Text and Tables",
+      "url": "https://arxiv.org/abs/2602.23286v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23285v1",
+      "title": "ODEBrain: Continuous-Time EEG Graph for Modeling Dynamic Brain Networks",
+      "url": "https://arxiv.org/abs/2602.23285v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23276v1",
+      "title": "CXReasonAgent: Evidence-Grounded Diagnostic Reasoning Agent for Chest X-rays",
+      "url": "https://arxiv.org/abs/2602.23276v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23271v1",
+      "title": "Evaluating Stochasticity in Deep Research Agents",
+      "url": "https://arxiv.org/abs/2602.23271v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23259v1",
+      "title": "Risk-Aware World Model Predictive Control for Generalizable End-to-End Autonomous Driving",
+      "url": "https://arxiv.org/abs/2602.23259v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23258v1",
+      "title": "AgentDropoutV2: Optimizing Information Flow in Multi-Agent Systems via Test-Time Rectify-or-Reject Pruning",
+      "url": "https://arxiv.org/abs/2602.23258v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23248v1",
+      "title": "Mitigating Legibility Tax with Decoupled Prover-Verifier Games",
+      "url": "https://arxiv.org/abs/2602.23248v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23242v1",
+      "title": "A Model-Free Universal AI",
+      "url": "https://arxiv.org/abs/2602.23242v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23239v1",
+      "title": "Agency and Architectural Limits: Why Optimization-Based Systems Cannot Be Norm-Responsive",
+      "url": "https://arxiv.org/abs/2602.23239v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23235v1",
+      "title": "Spatio-Temporal Token Pruning for Efficient High-Resolution GUI Agents",
+      "url": "https://arxiv.org/abs/2602.23235v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23234v1",
+      "title": "Scaling Search Relevance: Augmenting App Store Ranking with LLM-Generated Judgments",
+      "url": "https://arxiv.org/abs/2602.23234v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23232v1",
+      "title": "ReCoN-Ipsundrum: An Inspectable Recurrent Persistence Loop Agent with Affect-Coupled Control and Mechanism-Linked Consciousness Indicator Assays",
+      "url": "https://arxiv.org/abs/2602.23232v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23228v1",
+      "title": "MovieTeller: Tool-augmented Movie Synopsis with ID Consistent Progressive Abstraction",
+      "url": "https://arxiv.org/abs/2602.23228v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23225v1",
+      "title": "Why Diffusion Language Models Struggle with Truly Parallel (Non-Autoregressive) Decoding?",
+      "url": "https://arxiv.org/abs/2602.23225v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23203v1",
+      "title": "ColoDiff: Integrating Dynamic Consistency With Content Awareness for Colonoscopy Video Generation",
+      "url": "https://arxiv.org/abs/2602.23203v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23199v1",
+      "title": "SC-Arena: A Natural Language Benchmark for Single-Cell Reasoning with Knowledge-Augmented Evaluation",
+      "url": "https://arxiv.org/abs/2602.23199v1",
+      "source_id": "arxiv_cs_AI",
+      "source_name": "arXiv cs.AI"
+    },
+    {
+      "id": "2602.23358v1",
+      "title": "A Dataset is Worth 1 MB",
+      "url": "https://arxiv.org/abs/2602.23358v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23341v1",
+      "title": "Mean Estimation from Coarse Data: Characterizations and Efficient Algorithms",
+      "url": "https://arxiv.org/abs/2602.23341v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23336v1",
+      "title": "Differentiable Zero-One Loss via Hypersimplex Projections",
+      "url": "https://arxiv.org/abs/2602.23336v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23321v1",
+      "title": "Deep ensemble graph neural networks for probabilistic cosmic-ray direction and energy reconstruction in autonomous radio arrays",
+      "url": "https://arxiv.org/abs/2602.23321v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23320v1",
+      "title": "ParamMem: Augmenting Language Agents with Parametric Reflective Memory",
+      "url": "https://arxiv.org/abs/2602.23320v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23305v1",
+      "title": "A Proper Scoring Rule for Virtual Staining",
+      "url": "https://arxiv.org/abs/2602.23305v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23303v1",
+      "title": "Inferential Mechanics Part 1: Causal Mechanistic Theories of Machine Learning in Chemical Biology with Implications",
+      "url": "https://arxiv.org/abs/2602.23303v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23295v1",
+      "title": "ManifoldGD: Training-Free Hierarchical Manifold Guidance for Diffusion-Based Dataset Distillation",
+      "url": "https://arxiv.org/abs/2602.23295v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23280v1",
+      "title": "Physics Informed Viscous Value Representations",
+      "url": "https://arxiv.org/abs/2602.23280v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23277v1",
+      "title": "Zeroth-Order Stackelberg Control in Combinatorial Congestion Games",
+      "url": "https://arxiv.org/abs/2602.23277v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23219v1",
+      "title": "Takeuchi's Information Criteria as Generalization Measures for DNNs Close to NTK Regime",
+      "url": "https://arxiv.org/abs/2602.23219v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23214v1",
+      "title": "Plug-and-Play Diffusion Meets ADMM: Dual-Variable Coupling for Robust Medical Image Reconstruction",
+      "url": "https://arxiv.org/abs/2602.23214v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23201v1",
+      "title": "Tell Me What To Learn: Generalizing Neural Memory to be Controllable in Natural Language",
+      "url": "https://arxiv.org/abs/2602.23201v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23200v1",
+      "title": "InnerQ: Hardware-aware Tuning-free Quantization of KV Cache for Large Language Models",
+      "url": "https://arxiv.org/abs/2602.23200v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23197v1",
+      "title": "Fine-Tuning Without Forgetting In-Context Learning: A Theoretical Analysis of Linear Attention Models",
+      "url": "https://arxiv.org/abs/2602.23197v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23192v1",
+      "title": "FairQuant: Fairness-Aware Mixed-Precision Quantization for Medical Image Classification",
+      "url": "https://arxiv.org/abs/2602.23192v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23188v1",
+      "title": "Efficient Real-Time Adaptation of ROMs for Unsteady Flows Using Data Assimilation",
+      "url": "https://arxiv.org/abs/2602.23188v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23182v1",
+      "title": "Closing the gap on tabular data with Fourier and Implicit Categorical Features",
+      "url": "https://arxiv.org/abs/2602.23182v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23179v1",
+      "title": "Induction Meets Biology: Mechanisms of Repeat Detection in Protein Language Models",
+      "url": "https://arxiv.org/abs/2602.23179v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23167v1",
+      "title": "SettleFL: Trustless and Scalable Reward Settlement Protocol for Federated Learning on Permissionless Blockchains (Extended version)",
+      "url": "https://arxiv.org/abs/2602.23167v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23164v1",
+      "title": "MetaOthello: A Controlled Study of Multiple World Models in Transformers",
+      "url": "https://arxiv.org/abs/2602.23164v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23159v1",
+      "title": "Benchmarking Temporal Web3 Intelligence: Lessons from the FinSurvival 2025 Challenge",
+      "url": "https://arxiv.org/abs/2602.23159v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23146v1",
+      "title": "Partial recovery of meter-scale surface weather",
+      "url": "https://arxiv.org/abs/2602.23146v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23142v1",
+      "title": "Prediction of Diffusion Coefficients in Mixtures with Tensor Completion",
+      "url": "https://arxiv.org/abs/2602.23142v1",
+      "source_id": "arxiv_cs_LG",
+      "source_name": "arXiv cs.LG"
+    },
+    {
+      "id": "2602.23351v1",
+      "title": "Scale Can't Overcome Pragmatics: The Impact of Reporting Bias on Vision-Language Reasoning",
+      "url": "https://arxiv.org/abs/2602.23351v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.23300v1",
+      "title": "A Mixture-of-Experts Model for Multimodal Emotion Recognition in Conversations",
+      "url": "https://arxiv.org/abs/2602.23300v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.23266v1",
+      "title": "Discourse-Aware Dual-Track Streaming Response for Low-Latency Spoken Dialogue Systems",
+      "url": "https://arxiv.org/abs/2602.23266v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.23184v1",
+      "title": "MTRAG-UN: A Benchmark for Open Challenges in Multi-Turn RAG Conversations",
+      "url": "https://arxiv.org/abs/2602.23184v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.23163v1",
+      "title": "A Decision-Theoretic Formalisation of Steganography With Applications to LLM Monitoring",
+      "url": "https://arxiv.org/abs/2602.23163v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.23136v1",
+      "title": "Modality Collapse as Mismatched Decoding: Information-Theoretic Limits of Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2602.23136v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.23079v1",
+      "title": "Assessing Deanonymization Risks with Stylometry-Assisted LLM Agent",
+      "url": "https://arxiv.org/abs/2602.23079v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.23075v1",
+      "title": "CiteLLM: An Agentic Platform for Trustworthy Scientific Reference Discovery",
+      "url": "https://arxiv.org/abs/2602.23075v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.23071v1",
+      "title": "Quantity Convergence, Quality Divergence: Disentangling Fluency and Accuracy in L2 Mandarin Prosody",
+      "url": "https://arxiv.org/abs/2602.23071v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.23070v1",
+      "title": "Make It Hard to Hear, Easy to Learn: Long-Form Bengali ASR and Speaker Diarization via Extreme Augmentation and Perfect Alignment",
+      "url": "https://arxiv.org/abs/2602.23070v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.23062v1",
+      "title": "Toward Automatic Filling of Case Report Forms: A Case Study on Data from an Italian Emergency Department",
+      "url": "https://arxiv.org/abs/2602.23062v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.23061v1",
+      "title": "MoDora: Tree-Based Semi-Structured Document Analysis System",
+      "url": "https://arxiv.org/abs/2602.23061v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.23057v1",
+      "title": "Affine-Scaled Attention: Towards Flexible and Stable Transformer Attention",
+      "url": "https://arxiv.org/abs/2602.23057v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.22958v1",
+      "title": "Frequency-Ordered Tokenization for Better Text Compression",
+      "url": "https://arxiv.org/abs/2602.22958v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.22918v1",
+      "title": "Where Vision Becomes Text: Locating the OCR Routing Bottleneck in Vision-Language Models",
+      "url": "https://arxiv.org/abs/2602.22918v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.22911v1",
+      "title": "NoRA: Breaking the Linear Ceiling of Low-Rank Adaptation via Manifold Expansion",
+      "url": "https://arxiv.org/abs/2602.22911v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.22897v1",
+      "title": "OmniGAIA: Towards Native Omni-Modal AI Agents",
+      "url": "https://arxiv.org/abs/2602.22897v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.22871v1",
+      "title": "Test-Time Scaling with Diffusion Language Models via Reward-Guided Stitching",
+      "url": "https://arxiv.org/abs/2602.22871v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.22868v1",
+      "title": "Rejection Mixing: Fast Semantic Propagation of Mask Tokens for Efficient DLLM Inference",
+      "url": "https://arxiv.org/abs/2602.22868v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.22865v1",
+      "title": "Effective QA-driven Annotation of Predicate-Argument Relations Across Languages",
+      "url": "https://arxiv.org/abs/2602.22865v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.22846v1",
+      "title": "Improving Neural Argumentative Stance Classification in Controversial Topics with Emotion-Lexicon Features",
+      "url": "https://arxiv.org/abs/2602.22846v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.22831v1",
+      "title": "Moral Preferences of LLMs Under Directed Contextual Influence",
+      "url": "https://arxiv.org/abs/2602.22831v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.22828v1",
+      "title": "TCM-DiffRAG: Personalized Syndrome Differentiation Reasoning Method for Traditional Chinese Medicine based on Knowledge Graph and Chain of Thought",
+      "url": "https://arxiv.org/abs/2602.22828v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.22827v1",
+      "title": "TARAZ: Persian Short-Answer Question Benchmark for Cultural Evaluation of Language Models",
+      "url": "https://arxiv.org/abs/2602.22827v1",
+      "source_id": "arxiv_cs_CL",
+      "source_name": "arXiv cs.CL"
+    },
+    {
+      "id": "2602.21994v1",
+      "title": "BEDCrypt: Privacy-preserving interval analytics with homomorphic encryption",
+      "url": "https://arxiv.org/abs/2602.21994v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.22289v1",
+      "title": "What Topological and Geometric Structure Do Biological Foundation Models Learn? Evidence from 141 Hypotheses",
+      "url": "https://arxiv.org/abs/2602.22289v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.21550v1",
+      "title": "Extending Sequence Length is Not All You Need: Effective Integration of Multimodal Signals for Gene Expression Prediction",
+      "url": "https://arxiv.org/abs/2602.21550v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.21462v1",
+      "title": "Effects of Training Data Quality on Classifier Performance",
+      "url": "https://arxiv.org/abs/2602.21462v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.22247v1",
+      "title": "Multi-Dimensional Spectral Geometry of Biological Knowledge in Single-Cell Transformer Representations",
+      "url": "https://arxiv.org/abs/2602.22247v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.22239v1",
+      "title": "VAE-MS: An Asymmetric Variational Autoencoder for Mutational Signature Extraction",
+      "url": "https://arxiv.org/abs/2602.22239v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.22236v1",
+      "title": "CrossLLM-Mamba: Multimodal State Space Fusion of LLMs for RNA Interaction Prediction",
+      "url": "https://arxiv.org/abs/2602.22236v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.17532v1",
+      "title": "Systematic Evaluation of Single-Cell Foundation Model Interpretability Reveals Attention Captures Co-Expression Rather Than Unique Regulatory Signal",
+      "url": "https://arxiv.org/abs/2602.17532v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.17747v1",
+      "title": "AgriVariant: Variant Effect Prediction using DeepChem-Variant for Precision Breeding in Rice",
+      "url": "https://arxiv.org/abs/2602.17747v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.17739v1",
+      "title": "GeneZip: Region-Aware Compression for Long Context DNA Modeling",
+      "url": "https://arxiv.org/abs/2602.17739v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.17162v1",
+      "title": "JEPA-DNA: Grounding Genomic Foundation Models through Joint-Embedding Predictive Architectures",
+      "url": "https://arxiv.org/abs/2602.17162v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.16696v1",
+      "title": "Parameter-free representations outperform single-cell foundation models on downstream benchmarks",
+      "url": "https://arxiv.org/abs/2602.16696v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.16728v1",
+      "title": "FUNGAR: a pipeline for detecting antifungal resistance mutations directly from metagenomic short reads",
+      "url": "https://arxiv.org/abs/2602.16728v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.15253v1",
+      "title": "Scaling Laws for Masked-Reconstruction Transformers on Single-Cell Transcriptomics",
+      "url": "https://arxiv.org/abs/2602.15253v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.13346v1",
+      "title": "CellMaster: Collaborative Cell Type Annotation in Single-Cell Analysis",
+      "url": "https://arxiv.org/abs/2602.13346v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.11609v1",
+      "title": "scPilot: Large Language Model Reasoning Toward Automated Single-Cell Analysis and Discovery",
+      "url": "https://arxiv.org/abs/2602.11609v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.09649v2",
+      "title": "Population-scale Ancestral Recombination Graphs with tskit 1.0",
+      "url": "https://arxiv.org/abs/2602.09649v2",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.10156v1",
+      "title": "STRAND: Sequence-Conditioned Transport for Single-Cell Perturbations",
+      "url": "https://arxiv.org/abs/2602.10156v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.10152v1",
+      "title": "Validating Interpretability in siRNA Efficacy Prediction: A Perturbation-Based, Dataset-Aware Protocol",
+      "url": "https://arxiv.org/abs/2602.10152v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.09067v1",
+      "title": "AntigenLM: Structure-Aware DNA Language Modeling for Influenza",
+      "url": "https://arxiv.org/abs/2602.09067v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.08280v1",
+      "title": "ClusterChirp: A GPU-accelerated Web Server for Natural Language-Guided Interactive Visualization and Analysis of Large Omics Data",
+      "url": "https://arxiv.org/abs/2602.08280v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.09063v1",
+      "title": "scBench: Evaluating AI Agents on Single-Cell RNA-seq Analysis",
+      "url": "https://arxiv.org/abs/2602.09063v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.07805v1",
+      "title": "MetaHQ: Harmonized, high-quality metadata annotations of public omics samples and studies",
+      "url": "https://arxiv.org/abs/2602.07805v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.07648v1",
+      "title": "Alteration of the Brains Microbiome and Neuroinflammation Associated with Ventricular Catheters",
+      "url": "https://arxiv.org/abs/2602.07648v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.07475v1",
+      "title": "Bipartite Graph Attention-based Clustering for Large-scale scRNA-seq Data",
+      "url": "https://arxiv.org/abs/2602.07475v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.06394v1",
+      "title": "Unlocking Noisy Real-World Corpora for Foundation Model Pre-Training via Quality-Aware Tokenization",
+      "url": "https://arxiv.org/abs/2602.06394v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.04058v1",
+      "title": "RareCollab -- An Agentic System Diagnosing Mendelian Disorders with Integrated Phenotypic and Molecular Evidence",
+      "url": "https://arxiv.org/abs/2602.04058v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.04901v1",
+      "title": "Beyond Independent Genes: Learning Module-Inductive Representations for Gene Perturbation Prediction",
+      "url": "https://arxiv.org/abs/2602.04901v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.03477v1",
+      "title": "ScDiVa: Masked Discrete Diffusion for Joint Modeling of Single-Cell Identity and Expression",
+      "url": "https://arxiv.org/abs/2602.03477v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.03343v1",
+      "title": "MARADONER: Motif Activity Response Analysis Done Right",
+      "url": "https://arxiv.org/abs/2602.03343v1",
+      "source_id": "arxiv_q-bio_GN",
+      "source_name": "arXiv q-bio.GN"
+    },
+    {
+      "id": "2602.23274v1",
+      "title": "Exploiting network topology in brain-scale simulations of spiking neural networks",
+      "url": "https://arxiv.org/abs/2602.23274v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.23202v1",
+      "title": "Collective Dynamics in Spiking Neural Networks Beyond Dale's Principle",
+      "url": "https://arxiv.org/abs/2602.23202v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.22895v1",
+      "title": "SPD Learn: A Geometric Deep Learning Python Library for Neural Decoding Through Trivialization",
+      "url": "https://arxiv.org/abs/2602.22895v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.22523v1",
+      "title": "Cognitive Models and AI Algorithms Provide Templates for Designing Language Agents",
+      "url": "https://arxiv.org/abs/2602.22523v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.22408v1",
+      "title": "Exploring Human Behavior During Abstract Rule Inference and Problem Solving with the Cognitive Abstraction and Reasoning Corpus",
+      "url": "https://arxiv.org/abs/2602.22408v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.22364v1",
+      "title": "Spatiotemporal bursting in simulated cultures of cortical neurons",
+      "url": "https://arxiv.org/abs/2602.22364v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.21758v1",
+      "title": "Limits of optimal decoding under synaptic coarse-tuning",
+      "url": "https://arxiv.org/abs/2602.21758v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.21522v1",
+      "title": "One Brain, Omni Modalities: Towards Unified Non-Invasive Brain Decoding with Large Language Models",
+      "url": "https://arxiv.org/abs/2602.21522v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.19138v1",
+      "title": "CRCC: Contrast-Based Robust Cross-Subject and Cross-Site Representation Learning for EEG",
+      "url": "https://arxiv.org/abs/2602.19138v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.19023v1",
+      "title": "Critical Scaling and Metabolic Regulation in a Ginzburg--Landau Theory of Cognitive Dynamics",
+      "url": "https://arxiv.org/abs/2602.19023v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.18960v1",
+      "title": "Modularity is the Bedrock of Natural and Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2602.18960v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.18787v1",
+      "title": "From Modules to Movement: Deconstructing the Modular Architecture of the Motor System",
+      "url": "https://arxiv.org/abs/2602.18787v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.18715v1",
+      "title": "A Data-Driven Method to Map the Functional Organisation of Human Brain White Matter",
+      "url": "https://arxiv.org/abs/2602.18715v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.18690v1",
+      "title": "Neural Fields as World Models",
+      "url": "https://arxiv.org/abs/2602.18690v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.18637v1",
+      "title": "Online decoding of rat self-paced locomotion speed from EEG using recurrent neural networks",
+      "url": "https://arxiv.org/abs/2602.18637v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.18401v1",
+      "title": "Leakage and Second-Order Dynamics Improve Hippocampal RNN Replay",
+      "url": "https://arxiv.org/abs/2602.18401v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.17820v1",
+      "title": "Scaling and tuning to criticality in resting-state human magnetoencephalography",
+      "url": "https://arxiv.org/abs/2602.17820v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.17557v2",
+      "title": "Probability-Invariant Random Walk Learning on Gyral Folding-Based Cortical Similarity Networks for Alzheimer's and Lewy Body Dementia Diagnosis",
+      "url": "https://arxiv.org/abs/2602.17557v2",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.16887v1",
+      "title": "Construction of a classification model for dementia among Brazilian adults aged 50 and over",
+      "url": "https://arxiv.org/abs/2602.16887v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.16626v1",
+      "title": "A Systematic Evaluation of Sample-Level Tokenization Strategies for MEG Foundation Models",
+      "url": "https://arxiv.org/abs/2602.16626v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.16584v1",
+      "title": "The Representational Alignment Hypothesis: Evidence for and Consequences of Invariant Semantic Structure Across Embedding Modalities",
+      "url": "https://arxiv.org/abs/2602.16584v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.18507v1",
+      "title": "Fine-Pruning: A Biologically Inspired Algorithm for Personalization of Machine Learning Models",
+      "url": "https://arxiv.org/abs/2602.18507v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.16072v2",
+      "title": "Omni-iEEG: A Large-Scale, Comprehensive iEEG Dataset and Benchmark for Epilepsy Research",
+      "url": "https://arxiv.org/abs/2602.16072v2",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.16004v1",
+      "title": "Time-Varying Directed Interactions in Functional Brain Networks: Modeling and Validation",
+      "url": "https://arxiv.org/abs/2602.16004v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.15787v1",
+      "title": "Energy budgets govern synaptic precision and its regulation during plasticity",
+      "url": "https://arxiv.org/abs/2602.15787v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.15266v1",
+      "title": "A golden-ratio partition of information and the balance between prediction and surprise: a neuro-cognitive route to antifragility",
+      "url": "https://arxiv.org/abs/2602.15266v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.14885v1",
+      "title": "Drift-Diffusion Matching: Embedding dynamics in latent manifolds of asymmetric neural networks",
+      "url": "https://arxiv.org/abs/2602.14885v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.14843v1",
+      "title": "Evolutionarily Primitive Social Entities",
+      "url": "https://arxiv.org/abs/2602.14843v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.13887v1",
+      "title": "Human-Aligned Evaluation of a Pixel-wise DNN Color Constancy Model",
+      "url": "https://arxiv.org/abs/2602.13887v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.13421v1",
+      "title": "Metabolic cost of information processing in Poisson variational autoencoders",
+      "url": "https://arxiv.org/abs/2602.13421v1",
+      "source_id": "arxiv_q-bio_NC",
+      "source_name": "arXiv q-bio.NC"
+    },
+    {
+      "id": "2602.23257v1",
+      "title": "Randomization Tests in Switchback Experiments",
+      "url": "https://arxiv.org/abs/2602.23257v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.23087v1",
+      "title": "Forecasting on the Accuracy-Timeliness Frontier: Two Novel `Look Ahead' Predictors",
+      "url": "https://arxiv.org/abs/2602.23087v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.21903v1",
+      "title": "Jackknife Inference for Fixed Effects Models",
+      "url": "https://arxiv.org/abs/2602.21903v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.20856v1",
+      "title": "Stochastic Discount Factors with Cross-Asset Spillovers",
+      "url": "https://arxiv.org/abs/2602.20856v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.20581v1",
+      "title": "Using Prior Studies to Design Experiments: An Empirical Bayes Approach",
+      "url": "https://arxiv.org/abs/2602.20581v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.20383v1",
+      "title": "Detecting and Mitigating Group Bias in Heterogeneous Treatment Effects",
+      "url": "https://arxiv.org/abs/2602.20383v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.20115v1",
+      "title": "Compound decisions and empirical Bayes via Bayesian nonparametrics",
+      "url": "https://arxiv.org/abs/2602.20115v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.19740v1",
+      "title": "Volatility Spillovers in China's Real Estate Crisis: A Network Approach",
+      "url": "https://arxiv.org/abs/2602.19740v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.19705v1",
+      "title": "Model Selection in High-Dimensional Linear Regression using Boosting with Multiple Testing",
+      "url": "https://arxiv.org/abs/2602.19705v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.19703v1",
+      "title": "Testing Effect Homogeneity and Confounding in High-Dimensional Experimental and Observational Studies",
+      "url": "https://arxiv.org/abs/2602.19703v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.19658v1",
+      "title": "On covariation estimation for multivariate continuous Itô semimartingales with noise in non-synchronous observation schemes",
+      "url": "https://arxiv.org/abs/2602.19658v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.19645v1",
+      "title": "Pre-averaging estimators of the ex-post covariance matrix in noisy diffusion models with non-synchronous data",
+      "url": "https://arxiv.org/abs/2602.19645v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.19384v1",
+      "title": "How Robust are Robustness Checks?",
+      "url": "https://arxiv.org/abs/2602.19384v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.19290v1",
+      "title": "Distributional Discontinuity Design",
+      "url": "https://arxiv.org/abs/2602.19290v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.19287v1",
+      "title": "Asymptotic theory of range-based multipower variation",
+      "url": "https://arxiv.org/abs/2602.19287v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.19279v1",
+      "title": "Distributional Effects in Censored Quantile Regressions with Endogeneity and Heteroskedasticity",
+      "url": "https://arxiv.org/abs/2602.19279v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.19201v1",
+      "title": "Panel Quantile Regression with Common Shocks",
+      "url": "https://arxiv.org/abs/2602.19201v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.19154v1",
+      "title": "Demand estimation without outside good shares",
+      "url": "https://arxiv.org/abs/2602.19154v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.18592v1",
+      "title": "A Roof Over Risk: A House Price-at-Risk Framework for Hungary",
+      "url": "https://arxiv.org/abs/2602.18592v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.17543v1",
+      "title": "genriesz: A Python Package for Automatic Debiased Machine Learning with Generalized Riesz Regression",
+      "url": "https://arxiv.org/abs/2602.17543v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.17052v1",
+      "title": "Generative modeling for the bootstrap",
+      "url": "https://arxiv.org/abs/2602.17052v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.16527v1",
+      "title": "Model selection confidence sets for time series models with applications to electricity load data",
+      "url": "https://arxiv.org/abs/2602.16527v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.16376v1",
+      "title": "Two-way Clustering Robust Variance Estimator in Quantile Regression Models",
+      "url": "https://arxiv.org/abs/2602.16376v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.16310v1",
+      "title": "Introducing the b-value: combining unbiased and biased estimators from a sensitivity analysis perspective",
+      "url": "https://arxiv.org/abs/2602.16310v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.16061v1",
+      "title": "Partial Identification under Missing Data Using Weak Shadow Variables from Pretrained Models",
+      "url": "https://arxiv.org/abs/2602.16061v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.16733v1",
+      "title": "Scaling Reproducibility: An AI-Assisted Workflow for Large-Scale Reanalysis",
+      "url": "https://arxiv.org/abs/2602.16733v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.15730v1",
+      "title": "Causal Effect Estimation with Latent Textual Treatments",
+      "url": "https://arxiv.org/abs/2602.15730v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.15690v2",
+      "title": "Income Inequality and Economic Growth: A Meta-Analytic Approach",
+      "url": "https://arxiv.org/abs/2602.15690v2",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.15600v1",
+      "title": "The geometry of online conversations and the causal antecedents of conflictual discourse",
+      "url": "https://arxiv.org/abs/2602.15600v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.15559v1",
+      "title": "Fixed-Horizon Self-Normalized Inference for Adaptive Experiments via Martingale AIPW/DML with Logged Propensities",
+      "url": "https://arxiv.org/abs/2602.15559v1",
+      "source_id": "arxiv_econ_EM",
+      "source_name": "arXiv econ.EM"
+    },
+    {
+      "id": "2602.23093v1",
+      "title": "Three AI-agents walk into a bar . . . . `Lord of the Flies' tribalism emerges among smart AI-Agents",
+      "url": "https://arxiv.org/abs/2602.23093v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.22892v1",
+      "title": "Supervised tax compliance and evasion from a spatial evolutionary game perspective",
+      "url": "https://arxiv.org/abs/2602.22892v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.22563v1",
+      "title": "The Swarm Intelligence Freeway-Urban Trajectories (SWIFTraj) Dataset - Part I: Dataset Description and Applications",
+      "url": "https://arxiv.org/abs/2602.22563v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.22350v1",
+      "title": "Engineered Simultaneity: The Physical Impossibility of Consolidated Price Discovery Across Spacelike-Separated Exchanges",
+      "url": "https://arxiv.org/abs/2602.22350v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.22031v1",
+      "title": "Academic collaborations and movements towards successful careers in physics",
+      "url": "https://arxiv.org/abs/2602.22031v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.22019v1",
+      "title": "Capacity drop accounting for microscopic vehicle interaction effects: analytical model and validation with high-resolution trajectories",
+      "url": "https://arxiv.org/abs/2602.22019v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.21961v1",
+      "title": "Robustness in sparse artificial neural networks trained with adaptive topology",
+      "url": "https://arxiv.org/abs/2602.21961v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.21954v1",
+      "title": "The Swarm Intelligence Freeway-Urban Trajectories (SWIFTraj) Dataset - Part II: A Graph-Based Approach for Trajectory Connection",
+      "url": "https://arxiv.org/abs/2602.21954v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.21926v1",
+      "title": "Bridging Through Absence: How Comeback Researchers Bridge Knowledge Gaps Through Structural Re-emergence",
+      "url": "https://arxiv.org/abs/2602.21926v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.21869v1",
+      "title": "A Bayesian approach to out-of-sample network reconstruction",
+      "url": "https://arxiv.org/abs/2602.21869v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.21838v1",
+      "title": "Selecting representative community partitions under modularity degeneracy: the STAR method",
+      "url": "https://arxiv.org/abs/2602.21838v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.21727v1",
+      "title": "On the equivalence between nonlinear graph-based dynamics and linear dynamics on higher-order networks",
+      "url": "https://arxiv.org/abs/2602.21727v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.21491v1",
+      "title": "Modeling plant disease spread via high-resolution human mobility networks",
+      "url": "https://arxiv.org/abs/2602.21491v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.21369v1",
+      "title": "Structurally Conditioned Diffusion Reproduces Skills-Based Stratification",
+      "url": "https://arxiv.org/abs/2602.21369v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.21029v1",
+      "title": "On the non-uniformity of the 2026 FIFA World Cup draw",
+      "url": "https://arxiv.org/abs/2602.21029v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.20936v1",
+      "title": "Empathy Modeling in Active Inference Agents for Perspective-Taking and Alignment",
+      "url": "https://arxiv.org/abs/2602.20936v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.20897v1",
+      "title": "Impact of individual actions on the collective response of social systems",
+      "url": "https://arxiv.org/abs/2602.20897v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.20837v1",
+      "title": "Recurrent patterns of user behavior in different electoral campaigns: A Twitter analysis of the Spanish general elections of 2015 and 2016",
+      "url": "https://arxiv.org/abs/2602.20837v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.20821v1",
+      "title": "Relationship between ideology and language in the Catalan independence context",
+      "url": "https://arxiv.org/abs/2602.20821v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.20713v1",
+      "title": "Modeling financial transactions via random walks on temporal networks",
+      "url": "https://arxiv.org/abs/2602.20713v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.20044v1",
+      "title": "Let There Be Claws: An Early Social Network Analysis of AI Agents on Moltbook",
+      "url": "https://arxiv.org/abs/2602.20044v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.19939v1",
+      "title": "Mass Manipulation in Simulated Social Networks: Dominating vs. Diversifying Attention",
+      "url": "https://arxiv.org/abs/2602.19939v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.19684v1",
+      "title": "Group adaptation drives opinion dynamics in higher-order networks",
+      "url": "https://arxiv.org/abs/2602.19684v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.19453v1",
+      "title": "Emergence of opinion splits in the Sznajd model with latency",
+      "url": "https://arxiv.org/abs/2602.19453v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.19389v1",
+      "title": "Extension of the fusion power plant costing standard",
+      "url": "https://arxiv.org/abs/2602.19389v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.18892v1",
+      "title": "Evolving scale-free networks and node-based random edge deletion",
+      "url": "https://arxiv.org/abs/2602.18892v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.18581v1",
+      "title": "Learning Beyond Optimization: Stress-Gated Dynamical Regime Regulation in Autonomous Systems",
+      "url": "https://arxiv.org/abs/2602.18581v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.18152v1",
+      "title": "The Statistical Signature of LLMs",
+      "url": "https://arxiv.org/abs/2602.18152v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.18088v1",
+      "title": "Beyond Individual Influence: The Role of Echo Chambers and Community Seeding in the Multilayer three state q-Voter Model",
+      "url": "https://arxiv.org/abs/2602.18088v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    },
+    {
+      "id": "2602.18056v1",
+      "title": "Effect of vehicle groups on heterogeneous disordered traffic flow",
+      "url": "https://arxiv.org/abs/2602.18056v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "source_name": "arXiv physics.soc-ph"
+    }
+  ],
+  "accepted": [
+    {
+      "id": "2602.22239v1",
+      "title": "VAE-MS: An Asymmetric Variational Autoencoder for Mutational Signature Extraction",
+      "url": "https://arxiv.org/abs/2602.22239v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 18.3,
+      "scores": {
+        "rigor": 4.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 18.275
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.5/5); cross-domain potential — sparks interest outside its field (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.18637v1",
+      "title": "Online decoding of rat self-paced locomotion speed from EEG using recurrent neural networks",
+      "url": "https://arxiv.org/abs/2602.18637v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 18.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 4.0,
+        "discussion_trigger": 3.3,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 18.225
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (4.0/5); discussion trigger — likely to generate substantive replies (3.3/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23199v1",
+      "title": "SC-Arena: A Natural Language Benchmark for Single-Cell Reasoning with Knowledge-Augmented Evaluation",
+      "url": "https://arxiv.org/abs/2602.23199v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 18.2,
+      "scores": {
+        "rigor": 4.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 18.174999999999997
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.5/5); cross-domain potential — sparks interest outside its field (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.16626v1",
+      "title": "A Systematic Evaluation of Sample-Level Tokenization Strategies for MEG Foundation Models",
+      "url": "https://arxiv.org/abs/2602.16626v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 17.9,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 3.3,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 17.9
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); discussion trigger — likely to generate substantive replies (3.3/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.22865v1",
+      "title": "Effective QA-driven Annotation of Predicate-Argument Relations Across Languages",
+      "url": "https://arxiv.org/abs/2602.22865v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 17.9,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 4.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 17.85
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (4.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.21838v1",
+      "title": "Selecting representative community partitions under modularity degeneracy: the STAR method",
+      "url": "https://arxiv.org/abs/2602.21838v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 17.9,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 4.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 17.85
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (4.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23320v1",
+      "title": "ParamMem: Augmenting Language Agents with Parametric Reflective Memory",
+      "url": "https://arxiv.org/abs/2602.23320v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 17.6,
+      "scores": {
+        "rigor": 4.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 17.65
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.5/5); cross-domain potential — sparks interest outside its field (3.5/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.04901v1",
+      "title": "Beyond Independent Genes: Learning Module-Inductive Representations for Gene Perturbation Prediction",
+      "url": "https://arxiv.org/abs/2602.04901v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 17.5,
+      "scores": {
+        "rigor": 4.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 17.549999999999997
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.5/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.20383v1",
+      "title": "Detecting and Mitigating Group Bias in Heterogeneous Treatment Effects",
+      "url": "https://arxiv.org/abs/2602.20383v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 17.5,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 17.525
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.19939v1",
+      "title": "Mass Manipulation in Simulated Social Networks: Dominating vs. Diversifying Attention",
+      "url": "https://arxiv.org/abs/2602.19939v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 17.4,
+      "scores": {
+        "rigor": 4.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.8,
+        "novelty": 2.8,
+        "weighted_total": 17.425
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.5/5); cross-domain potential — sparks interest outside its field (3.5/5)"
+    },
+    {
+      "id": "2602.23353v1",
+      "title": "SOTAlign: Semi-Supervised Alignment of Unimodal Vision and Language Models via Optimal Transport",
+      "url": "https://arxiv.org/abs/2602.23353v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 17.4,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.6999999999999993,
+        "weighted_total": 17.4
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); novelty — new approach or first-of-kind (3.7/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23228v1",
+      "title": "MovieTeller: Tool-augmented Movie Synopsis with ID Consistent Progressive Abstraction",
+      "url": "https://arxiv.org/abs/2602.23228v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 17.3,
+      "scores": {
+        "rigor": 4.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.6999999999999993,
+        "weighted_total": 17.324999999999996
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.5/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.7/5)"
+    },
+    {
+      "id": "2602.23075v1",
+      "title": "CiteLLM: An Agentic Platform for Trustworthy Scientific Reference Discovery",
+      "url": "https://arxiv.org/abs/2602.23075v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 17.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.3,
+        "novelty": 3.6999999999999993,
+        "weighted_total": 17.3
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); discussion trigger — likely to generate substantive replies (3.3/5); novelty — new approach or first-of-kind (3.7/5) [ethics/policy]"
+    },
+    {
+      "id": "2602.22289v1",
+      "title": "What Topological and Geometric Structure Do Biological Foundation Models Learn? Evidence from 141 Hypotheses",
+      "url": "https://arxiv.org/abs/2602.22289v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 17.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.3,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 17.275
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.3/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.18581v1",
+      "title": "Learning Beyond Optimization: Stress-Gated Dynamical Regime Regulation in Autonomous Systems",
+      "url": "https://arxiv.org/abs/2602.18581v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 17.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.3,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 17.275
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.3/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.22828v1",
+      "title": "TCM-DiffRAG: Personalized Syndrome Differentiation Reasoning Method for Traditional Chinese Medicine based on Knowledge Graph and Chain of Thought",
+      "url": "https://arxiv.org/abs/2602.22828v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 17.2,
+      "scores": {
+        "rigor": 4.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 17.249999999999996
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.5/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23303v1",
+      "title": "Inferential Mechanics Part 1: Causal Mechanistic Theories of Machine Learning in Chemical Biology with Implications",
+      "url": "https://arxiv.org/abs/2602.23303v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 17.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 17.225
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23280v1",
+      "title": "Physics Informed Viscous Value Representations",
+      "url": "https://arxiv.org/abs/2602.23280v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 17.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 17.225
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23164v1",
+      "title": "MetaOthello: A Controlled Study of Multiple World Models in Transformers",
+      "url": "https://arxiv.org/abs/2602.23164v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 17.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 4.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 17.225
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (4.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.16004v1",
+      "title": "Time-Varying Directed Interactions in Functional Brain Networks: Modeling and Validation",
+      "url": "https://arxiv.org/abs/2602.16004v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 17.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 4.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 17.225
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (4.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23225v1",
+      "title": "Why Diffusion Language Models Struggle with Truly Parallel (Non-Autoregressive) Decoding?",
+      "url": "https://arxiv.org/abs/2602.23225v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 17.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.3,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 17.175
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.3/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.03477v1",
+      "title": "ScDiVa: Masked Discrete Diffusion for Joint Modeling of Single-Cell Identity and Expression",
+      "url": "https://arxiv.org/abs/2602.03477v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 17.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.8,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 17.175
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.22408v1",
+      "title": "Exploring Human Behavior During Abstract Rule Inference and Problem Solving with the Cognitive Abstraction and Reasoning Corpus",
+      "url": "https://arxiv.org/abs/2602.22408v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 17.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.8,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 17.175
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23274v1",
+      "title": "Exploiting network topology in brain-scale simulations of spiking neural networks",
+      "url": "https://arxiv.org/abs/2602.23274v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 17.1,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 3.3,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 17.15
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.5/5); discussion trigger — likely to generate substantive replies (3.3/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.23159v1",
+      "title": "Benchmarking Temporal Web3 Intelligence: Lessons from the FinSurvival 2025 Challenge",
+      "url": "https://arxiv.org/abs/2602.23159v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 17.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 4.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 17.125
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (4.0/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.19384v1",
+      "title": "How Robust are Robustness Checks?",
+      "url": "https://arxiv.org/abs/2602.19384v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 17.1,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 3.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 17.1
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.5/5); discussion trigger — likely to generate substantive replies (3.5/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23259v1",
+      "title": "Risk-Aware World Model Predictive Control for Generalizable End-to-End Autonomous Driving",
+      "url": "https://arxiv.org/abs/2602.23259v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 17.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 17.099999999999998
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.4/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23276v1",
+      "title": "CXReasonAgent: Evidence-Grounded Diagnostic Reasoning Agent for Chest X-rays",
+      "url": "https://arxiv.org/abs/2602.23276v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 17.0,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 17.0
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA, ethics/policy]"
+    },
+    {
+      "id": "2602.16072v2",
+      "title": "Omni-iEEG: A Large-Scale, Comprehensive iEEG Dataset and Benchmark for Epilepsy Research",
+      "url": "https://arxiv.org/abs/2602.16072v2",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 17.0,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 4.0,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 17.0
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (4.0/5); discussion trigger — likely to generate substantive replies (3.0/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.19703v1",
+      "title": "Testing Effect Homogeneity and Confounding in High-Dimensional Experimental and Observational Studies",
+      "url": "https://arxiv.org/abs/2602.19703v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 17.0,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.8,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.975
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.19138v1",
+      "title": "CRCC: Contrast-Based Robust Cross-Subject and Cross-Site Representation Learning for EEG",
+      "url": "https://arxiv.org/abs/2602.19138v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 17.0,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 4.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.974999999999998
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (4.0/5); novelty — new approach or first-of-kind (3.4/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23219v1",
+      "title": "Takeuchi's Information Criteria as Generalization Measures for DNNs Close to NTK Regime",
+      "url": "https://arxiv.org/abs/2602.23219v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 16.9,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 16.925
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.23142v1",
+      "title": "Prediction of Diffusion Coefficients in Mixtures with Tensor Completion",
+      "url": "https://arxiv.org/abs/2602.23142v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 16.9,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 16.925
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.23061v1",
+      "title": "MoDora: Tree-Based Semi-Structured Document Analysis System",
+      "url": "https://arxiv.org/abs/2602.23061v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.8,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.8
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.22911v1",
+      "title": "NoRA: Breaking the Linear Ceiling of Low-Rank Adaptation via Manifold Expansion",
+      "url": "https://arxiv.org/abs/2602.22911v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.8,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.8
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.10152v1",
+      "title": "Validating Interpretability in siRNA Efficacy Prediction: A Perturbation-Based, Dataset-Aware Protocol",
+      "url": "https://arxiv.org/abs/2602.10152v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 16.8,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.8
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.16584v1",
+      "title": "The Representational Alignment Hypothesis: Evidence for and Consequences of Invariant Semantic Structure Across Embedding Modalities",
+      "url": "https://arxiv.org/abs/2602.16584v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 16.8,
+      "scores": {
+        "rigor": 4.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.8,
+        "novelty": 2.8,
+        "weighted_total": 16.8
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.5/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.23057v1",
+      "title": "Affine-Scaled Attention: Towards Flexible and Stable Transformer Attention",
+      "url": "https://arxiv.org/abs/2602.23057v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.8,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.8,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.799999999999997
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.20044v1",
+      "title": "Let There Be Claws: An Early Social Network Analysis of AI Agents on Moltbook",
+      "url": "https://arxiv.org/abs/2602.20044v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 16.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.8,
+        "novelty": 2.8,
+        "weighted_total": 16.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5)"
+    },
+    {
+      "id": "2602.22897v1",
+      "title": "OmniGAIA: Towards Native Omni-Modal AI Agents",
+      "url": "https://arxiv.org/abs/2602.22897v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.6,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.6999999999999993,
+        "weighted_total": 16.65
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.7/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.22827v1",
+      "title": "TARAZ: Persian Short-Answer Question Benchmark for Cultural Evaluation of Language Models",
+      "url": "https://arxiv.org/abs/2602.22827v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.625
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23285v1",
+      "title": "ODEBrain: Continuous-Time EEG Graph for Modeling Dynamic Brain Networks",
+      "url": "https://arxiv.org/abs/2602.23285v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 16.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.6
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23305v1",
+      "title": "A Proper Scoring Rule for Virtual Staining",
+      "url": "https://arxiv.org/abs/2602.23305v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 16.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.6
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23201v1",
+      "title": "Tell Me What To Learn: Generalizing Neural Memory to be Controllable in Natural Language",
+      "url": "https://arxiv.org/abs/2602.23201v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 16.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.6
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23192v1",
+      "title": "FairQuant: Fairness-Aware Mixed-Precision Quantization for Medical Image Classification",
+      "url": "https://arxiv.org/abs/2602.23192v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 16.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.6
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.17820v1",
+      "title": "Scaling and tuning to criticality in resting-state human magnetoencephalography",
+      "url": "https://arxiv.org/abs/2602.17820v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 16.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.6
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.14885v1",
+      "title": "Drift-Diffusion Matching: Embedding dynamics in latent manifolds of asymmetric neural networks",
+      "url": "https://arxiv.org/abs/2602.14885v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 16.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.6
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.19201v1",
+      "title": "Panel Quantile Regression with Common Shocks",
+      "url": "https://arxiv.org/abs/2602.19201v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 16.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.6
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.21954v1",
+      "title": "The Swarm Intelligence Freeway-Urban Trajectories (SWIFTraj) Dataset - Part II: A Graph-Based Approach for Trajectory Connection",
+      "url": "https://arxiv.org/abs/2602.21954v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 16.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.6999999999999993,
+        "weighted_total": 16.575
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.7/5)"
+    },
+    {
+      "id": "2602.22918v1",
+      "title": "Where Vision Becomes Text: Locating the OCR Routing Bottleneck in Vision-Language Models",
+      "url": "https://arxiv.org/abs/2602.22918v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.6,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 3.3,
+        "novelty": 2.8,
+        "weighted_total": 16.55
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.5/5); discussion trigger — likely to generate substantive replies (3.3/5)"
+    },
+    {
+      "id": "2602.16696v1",
+      "title": "Parameter-free representations outperform single-cell foundation models on downstream benchmarks",
+      "url": "https://arxiv.org/abs/2602.16696v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 16.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.8,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.55
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.22846v1",
+      "title": "Improving Neural Argumentative Stance Classification in Controversial Topics with Emotion-Lexicon Features",
+      "url": "https://arxiv.org/abs/2602.22846v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.5,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 16.5
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.17162v1",
+      "title": "JEPA-DNA: Grounding Genomic Foundation Models through Joint-Embedding Predictive Architectures",
+      "url": "https://arxiv.org/abs/2602.17162v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 16.5,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.5
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.5/5); novelty — new approach or first-of-kind (3.4/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23318v1",
+      "title": "Generalized Rapid Action Value Estimation in Memory-Constrained Environments",
+      "url": "https://arxiv.org/abs/2602.23318v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 16.5,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.475
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23300v1",
+      "title": "A Mixture-of-Experts Model for Multimodal Emotion Recognition in Conversations",
+      "url": "https://arxiv.org/abs/2602.23300v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.5,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.474999999999998
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.22236v1",
+      "title": "CrossLLM-Mamba: Multimodal State Space Fusion of LLMs for RNA Interaction Prediction",
+      "url": "https://arxiv.org/abs/2602.22236v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 16.5,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.474999999999998
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23214v1",
+      "title": "Plug-and-Play Diffusion Meets ADMM: Dual-Variable Coupling for Robust Medical Image Reconstruction",
+      "url": "https://arxiv.org/abs/2602.23214v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 16.4,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.424999999999997
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.18507v1",
+      "title": "Fine-Pruning: A Biologically Inspired Algorithm for Personalization of Machine Learning Models",
+      "url": "https://arxiv.org/abs/2602.18507v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 16.4,
+      "scores": {
+        "rigor": 4.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 16.424999999999997
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.5/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.23202v1",
+      "title": "Collective Dynamics in Spiking Neural Networks Beyond Dale's Principle",
+      "url": "https://arxiv.org/abs/2602.23202v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 16.4,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.3,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.35
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); discussion trigger — likely to generate substantive replies (3.3/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.18690v1",
+      "title": "Neural Fields as World Models",
+      "url": "https://arxiv.org/abs/2602.18690v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 16.4,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.8,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.35
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.17739v1",
+      "title": "GeneZip: Region-Aware Compression for Long Context DNA Modeling",
+      "url": "https://arxiv.org/abs/2602.17739v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.325000000000003
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23296v1",
+      "title": "Conformalized Neural Networks for Federated Uncertainty Quantification under Dual Heterogeneity",
+      "url": "https://arxiv.org/abs/2602.23296v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 16.3
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5)"
+    },
+    {
+      "id": "2602.23136v1",
+      "title": "Modality Collapse as Mismatched Decoding: Information-Theoretic Limits of Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2602.23136v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 16.3
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5)"
+    },
+    {
+      "id": "2602.09067v1",
+      "title": "AntigenLM: Structure-Aware DNA Language Modeling for Influenza",
+      "url": "https://arxiv.org/abs/2602.09067v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 16.3
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5)"
+    },
+    {
+      "id": "2602.13887v1",
+      "title": "Human-Aligned Evaluation of a Pixel-wise DNN Color Constancy Model",
+      "url": "https://arxiv.org/abs/2602.13887v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 16.3
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5)"
+    },
+    {
+      "id": "2602.15690v2",
+      "title": "Income Inequality and Economic Growth: A Meta-Analytic Approach",
+      "url": "https://arxiv.org/abs/2602.15690v2",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 16.3
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5)"
+    },
+    {
+      "id": "2602.21926v1",
+      "title": "Bridging Through Absence: How Comeback Researchers Bridge Knowledge Gaps Through Structural Re-emergence",
+      "url": "https://arxiv.org/abs/2602.21926v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 16.3
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.5/5)"
+    },
+    {
+      "id": "2602.23359v1",
+      "title": "SeeThrough3D: Occlusion Aware 3D Control in Text-to-Image Generation",
+      "url": "https://arxiv.org/abs/2602.23359v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.275
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.23271v1",
+      "title": "Evaluating Stochasticity in Deep Research Agents",
+      "url": "https://arxiv.org/abs/2602.23271v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.275
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.23358v1",
+      "title": "A Dataset is Worth 1 MB",
+      "url": "https://arxiv.org/abs/2602.23358v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.275
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.23336v1",
+      "title": "Differentiable Zero-One Loss via Hypersimplex Projections",
+      "url": "https://arxiv.org/abs/2602.23336v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.275
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.23295v1",
+      "title": "ManifoldGD: Training-Free Hierarchical Manifold Guidance for Diffusion-Based Dataset Distillation",
+      "url": "https://arxiv.org/abs/2602.23295v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.275
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.23200v1",
+      "title": "InnerQ: Hardware-aware Tuning-free Quantization of KV Cache for Large Language Models",
+      "url": "https://arxiv.org/abs/2602.23200v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.275
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.23163v1",
+      "title": "A Decision-Theoretic Formalisation of Steganography With Applications to LLM Monitoring",
+      "url": "https://arxiv.org/abs/2602.23163v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.275
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.07475v1",
+      "title": "Bipartite Graph Attention-based Clustering for Large-scale scRNA-seq Data",
+      "url": "https://arxiv.org/abs/2602.07475v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.275
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.15730v1",
+      "title": "Causal Effect Estimation with Latent Textual Treatments",
+      "url": "https://arxiv.org/abs/2602.15730v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 16.3,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.275
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.18152v1",
+      "title": "The Statistical Signature of LLMs",
+      "url": "https://arxiv.org/abs/2602.18152v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 16.2,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.3,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.225
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.3/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23312v1",
+      "title": "Evaluating Zero-Shot and One-Shot Adaptation of Small Language Models in Leader-Follower Interaction",
+      "url": "https://arxiv.org/abs/2602.23312v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 16.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.175
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23258v1",
+      "title": "AgentDropoutV2: Optimizing Information Flow in Multi-Agent Systems via Test-Time Rectify-or-Reject Pruning",
+      "url": "https://arxiv.org/abs/2602.23258v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 16.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.175
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23235v1",
+      "title": "Spatio-Temporal Token Pruning for Efficient High-Resolution GUI Agents",
+      "url": "https://arxiv.org/abs/2602.23235v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 16.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.175
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23182v1",
+      "title": "Closing the gap on tabular data with Fourier and Implicit Categorical Features",
+      "url": "https://arxiv.org/abs/2602.23182v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 16.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.175
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23266v1",
+      "title": "Discourse-Aware Dual-Track Streaming Response for Low-Latency Spoken Dialogue Systems",
+      "url": "https://arxiv.org/abs/2602.23266v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.175
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.09063v1",
+      "title": "scBench: Evaluating AI Agents on Single-Cell RNA-seq Analysis",
+      "url": "https://arxiv.org/abs/2602.09063v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 16.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.175
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.07648v1",
+      "title": "Alteration of the Brains Microbiome and Neuroinflammation Associated with Ventricular Catheters",
+      "url": "https://arxiv.org/abs/2602.07648v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 16.2,
+      "scores": {
+        "rigor": 4.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.8,
+        "novelty": 2.8,
+        "weighted_total": 16.175
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.5/5)"
+    },
+    {
+      "id": "2602.18960v1",
+      "title": "Modularity is the Bedrock of Natural and Artificial Intelligence",
+      "url": "https://arxiv.org/abs/2602.18960v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 16.2,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 16.175
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.23087v1",
+      "title": "Forecasting on the Accuracy-Timeliness Frontier: Two Novel `Look Ahead' Predictors",
+      "url": "https://arxiv.org/abs/2602.23087v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 16.2,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.175
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.21522v1",
+      "title": "One Brain, Omni Modalities: Towards Unified Non-Invasive Brain Decoding with Large Language Models",
+      "url": "https://arxiv.org/abs/2602.21522v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 16.1,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 16.15
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.22868v1",
+      "title": "Rejection Mixing: Fast Semantic Propagation of Mask Tokens for Efficient DLLM Inference",
+      "url": "https://arxiv.org/abs/2602.22868v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.6999999999999993,
+        "weighted_total": 16.099999999999998
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.7/5)"
+    },
+    {
+      "id": "2602.22871v1",
+      "title": "Test-Time Scaling with Diffusion Language Models via Reward-Guided Stitching",
+      "url": "https://arxiv.org/abs/2602.22871v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.1,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.5/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.21758v1",
+      "title": "Limits of optimal decoding under synaptic coarse-tuning",
+      "url": "https://arxiv.org/abs/2602.21758v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 16.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.3,
+        "novelty": 2.8,
+        "weighted_total": 16.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); discussion trigger — likely to generate substantive replies (3.3/5)"
+    },
+    {
+      "id": "2602.13421v1",
+      "title": "Metabolic cost of information processing in Poisson variational autoencoders",
+      "url": "https://arxiv.org/abs/2602.13421v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 16.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.8,
+        "novelty": 2.8,
+        "weighted_total": 16.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.22031v1",
+      "title": "Academic collaborations and movements towards successful careers in physics",
+      "url": "https://arxiv.org/abs/2602.22031v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 16.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.8,
+        "novelty": 2.8,
+        "weighted_total": 16.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.18056v1",
+      "title": "Effect of vehicle groups on heterogeneous disordered traffic flow",
+      "url": "https://arxiv.org/abs/2602.18056v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 16.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.8,
+        "novelty": 2.8,
+        "weighted_total": 16.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.23286v1",
+      "title": "SPARTA: Scalable and Principled Benchmark of Tree-Structured Multi-hop QA over Text and Tables",
+      "url": "https://arxiv.org/abs/2602.23286v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 16.0,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.6999999999999993,
+        "weighted_total": 16.025
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.7/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.22831v1",
+      "title": "Moral Preferences of LLMs Under Directed Contextual Influence",
+      "url": "https://arxiv.org/abs/2602.22831v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 16.0,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.3,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 16.0
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.3/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA, ethics/policy]"
+    },
+    {
+      "id": "2602.23334v1",
+      "title": "Bitwise Systolic Array Architecture for Runtime-Reconfigurable Multi-precision Quantized Multiplication on Hardware Accelerators",
+      "url": "https://arxiv.org/abs/2602.23334v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 16.0,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.975000000000001
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23203v1",
+      "title": "ColoDiff: Integrating Dynamic Consistency With Content Awareness for Colonoscopy Video Generation",
+      "url": "https://arxiv.org/abs/2602.23203v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 16.0,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.975000000000001
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23277v1",
+      "title": "Zeroth-Order Stackelberg Control in Combinatorial Congestion Games",
+      "url": "https://arxiv.org/abs/2602.23277v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 16.0,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.975000000000001
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23179v1",
+      "title": "Induction Meets Biology: Mechanisms of Repeat Detection in Protein Language Models",
+      "url": "https://arxiv.org/abs/2602.23179v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 16.0,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.975000000000001
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.15253v1",
+      "title": "Scaling Laws for Masked-Reconstruction Transformers on Single-Cell Transcriptomics",
+      "url": "https://arxiv.org/abs/2602.15253v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 16.0,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.975000000000001
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.21550v1",
+      "title": "Extending Sequence Length is Not All You Need: Effective Integration of Multimodal Signals for Gene Expression Prediction",
+      "url": "https://arxiv.org/abs/2602.21550v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 15.9,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.6999999999999993,
+        "weighted_total": 15.95
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.7/5)"
+    },
+    {
+      "id": "2602.22892v1",
+      "title": "Supervised tax compliance and evasion from a spatial evolutionary game perspective",
+      "url": "https://arxiv.org/abs/2602.22892v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 15.9,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.8,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.924999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.1/5) [ethics/policy]"
+    },
+    {
+      "id": "2602.15266v1",
+      "title": "A golden-ratio partition of information and the balance between prediction and surprise: a neuro-cognitive route to antifragility",
+      "url": "https://arxiv.org/abs/2602.15266v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 15.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.8,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 15.899999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.23351v1",
+      "title": "Scale Can't Overcome Pragmatics: The Impact of Reporting Bias on Vision-Language Reasoning",
+      "url": "https://arxiv.org/abs/2602.23351v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 15.9,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 15.875
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); discussion trigger — likely to generate substantive replies (3.0/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23184v1",
+      "title": "MTRAG-UN: A Benchmark for Open Challenges in Multi-Turn RAG Conversations",
+      "url": "https://arxiv.org/abs/2602.23184v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 15.9,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.875
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.21869v1",
+      "title": "A Bayesian approach to out-of-sample network reconstruction",
+      "url": "https://arxiv.org/abs/2602.21869v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 15.9,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.875
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.13346v1",
+      "title": "CellMaster: Collaborative Cell Type Annotation in Single-Cell Analysis",
+      "url": "https://arxiv.org/abs/2602.13346v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 15.8,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.85
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.5/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.07805v1",
+      "title": "MetaHQ: Harmonized, high-quality metadata annotations of public omics samples and studies",
+      "url": "https://arxiv.org/abs/2602.07805v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 15.8,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.85
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.19684v1",
+      "title": "Group adaptation drives opinion dynamics in higher-order networks",
+      "url": "https://arxiv.org/abs/2602.19684v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 15.8,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.85
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23242v1",
+      "title": "A Model-Free Universal AI",
+      "url": "https://arxiv.org/abs/2602.23242v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 15.8,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 15.799999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.23329v1",
+      "title": "LLM Novice Uplift on Dual-Use, In Silico Biology Tasks",
+      "url": "https://arxiv.org/abs/2602.23329v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 15.749999999999998
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5); discussion trigger — likely to generate substantive replies (3.0/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23330v1",
+      "title": "Toward Expert Investment Teams:A Multi-Agent LLM System with Fine-Grained Trading Tasks",
+      "url": "https://arxiv.org/abs/2602.23330v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.8,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.725
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.18787v1",
+      "title": "From Modules to Movement: Deconstructing the Modular Architecture of the Motor System",
+      "url": "https://arxiv.org/abs/2602.18787v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.8,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.725
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.10156v1",
+      "title": "STRAND: Sequence-Conditioned Transport for Single-Cell Perturbations",
+      "url": "https://arxiv.org/abs/2602.10156v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 15.724999999999998
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.4/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23349v1",
+      "title": "FlashOptim: Optimizers for Memory Efficient Training",
+      "url": "https://arxiv.org/abs/2602.23349v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.700000000000001
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23360v1",
+      "title": "Model Agreement via Anchoring",
+      "url": "https://arxiv.org/abs/2602.23360v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.23341v1",
+      "title": "Mean Estimation from Coarse Data: Characterizations and Efficient Algorithms",
+      "url": "https://arxiv.org/abs/2602.23341v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 15.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.23197v1",
+      "title": "Fine-Tuning Without Forgetting In-Context Learning: A Theoretical Analysis of Linear Attention Models",
+      "url": "https://arxiv.org/abs/2602.23197v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 15.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.23071v1",
+      "title": "Quantity Convergence, Quality Divergence: Disentangling Fluency and Accuracy in L2 Mandarin Prosody",
+      "url": "https://arxiv.org/abs/2602.23071v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 15.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.23062v1",
+      "title": "Toward Automatic Filling of Case Report Forms: A Case Study on Data from an Italian Emergency Department",
+      "url": "https://arxiv.org/abs/2602.23062v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 15.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.22958v1",
+      "title": "Frequency-Ordered Tokenization for Better Text Compression",
+      "url": "https://arxiv.org/abs/2602.22958v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.22247v1",
+      "title": "Multi-Dimensional Spectral Geometry of Biological Knowledge in Single-Cell Transformer Representations",
+      "url": "https://arxiv.org/abs/2602.22247v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.17747v1",
+      "title": "AgriVariant: Variant Effect Prediction using DeepChem-Variant for Precision Breeding in Rice",
+      "url": "https://arxiv.org/abs/2602.17747v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.16728v1",
+      "title": "FUNGAR: a pipeline for detecting antifungal resistance mutations directly from metagenomic short reads",
+      "url": "https://arxiv.org/abs/2602.16728v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.16887v1",
+      "title": "Construction of a classification model for dementia among Brazilian adults aged 50 and over",
+      "url": "https://arxiv.org/abs/2602.16887v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.20581v1",
+      "title": "Using Prior Studies to Design Experiments: An Empirical Bayes Approach",
+      "url": "https://arxiv.org/abs/2602.20581v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.19279v1",
+      "title": "Distributional Effects in Censored Quantile Regressions with Endogeneity and Heteroskedasticity",
+      "url": "https://arxiv.org/abs/2602.19279v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.20897v1",
+      "title": "Impact of individual actions on the collective response of social systems",
+      "url": "https://arxiv.org/abs/2602.20897v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 15.7,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.23079v1",
+      "title": "Assessing Deanonymization Risks with Stylometry-Assisted LLM Agent",
+      "url": "https://arxiv.org/abs/2602.23079v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 15.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 15.649999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.19705v1",
+      "title": "Model Selection in High-Dimensional Linear Regression using Boosting with Multiple Testing",
+      "url": "https://arxiv.org/abs/2602.19705v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 15.649999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.16310v1",
+      "title": "Introducing the b-value: combining unbiased and biased estimators from a sensitivity analysis perspective",
+      "url": "https://arxiv.org/abs/2602.16310v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 15.649999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.18088v1",
+      "title": "Beyond Individual Influence: The Role of Echo Chambers and Community Seeding in the Multilayer three state q-Voter Model",
+      "url": "https://arxiv.org/abs/2602.18088v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 15.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.8,
+        "novelty": 2.8,
+        "weighted_total": 15.625
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.23234v1",
+      "title": "Scaling Search Relevance: Augmenting App Store Ranking with LLM-Generated Judgments",
+      "url": "https://arxiv.org/abs/2602.23234v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 15.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.55
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.19290v1",
+      "title": "Distributional Discontinuity Design",
+      "url": "https://arxiv.org/abs/2602.19290v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.55
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.1/5) [ethics/policy]"
+    },
+    {
+      "id": "2602.19389v1",
+      "title": "Extension of the fusion power plant costing standard",
+      "url": "https://arxiv.org/abs/2602.19389v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 15.6,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.55
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.1/5) [ethics/policy]"
+    },
+    {
+      "id": "2602.23146v1",
+      "title": "Partial recovery of meter-scale surface weather",
+      "url": "https://arxiv.org/abs/2602.23146v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 15.5,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.549999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.5/5)"
+    },
+    {
+      "id": "2602.17543v1",
+      "title": "genriesz: A Python Package for Automatic Debiased Machine Learning with Generalized Riesz Regression",
+      "url": "https://arxiv.org/abs/2602.17543v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.5,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.549999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.5/5)"
+    },
+    {
+      "id": "2602.21029v1",
+      "title": "On the non-uniformity of the 2026 FIFA World Cup draw",
+      "url": "https://arxiv.org/abs/2602.21029v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 15.5,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 15.524999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.23070v1",
+      "title": "Make It Hard to Hear, Easy to Learn: Long-Form Bengali ASR and Speaker Diarization via Extreme Augmentation and Perfect Alignment",
+      "url": "https://arxiv.org/abs/2602.23070v1",
+      "source_id": "arxiv_cs_CL",
+      "weighted_total": 15.4,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.424999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.22895v1",
+      "title": "SPD Learn: A Geometric Deep Learning Python Library for Neural Decoding Through Trivialization",
+      "url": "https://arxiv.org/abs/2602.22895v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 15.4,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.424999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.11609v1",
+      "title": "scPilot: Large Language Model Reasoning Toward Automated Single-Cell Analysis and Discovery",
+      "url": "https://arxiv.org/abs/2602.11609v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 15.4,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.350000000000001
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.17557v2",
+      "title": "Probability-Invariant Random Walk Learning on Gyral Folding-Based Cortical Similarity Networks for Alzheimer's and Lewy Body Dementia Diagnosis",
+      "url": "https://arxiv.org/abs/2602.17557v2",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 15.4,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.350000000000001
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23257v1",
+      "title": "Randomization Tests in Switchback Experiments",
+      "url": "https://arxiv.org/abs/2602.23257v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.4,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.350000000000001
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.19658v1",
+      "title": "On covariation estimation for multivariate continuous Itô semimartingales with noise in non-synchronous observation schemes",
+      "url": "https://arxiv.org/abs/2602.19658v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.4,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.350000000000001
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.16061v1",
+      "title": "Partial Identification under Missing Data Using Weak Shadow Variables from Pretrained Models",
+      "url": "https://arxiv.org/abs/2602.16061v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.4,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.350000000000001
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.22019v1",
+      "title": "Capacity drop accounting for microscopic vehicle interaction effects: analytical model and validation with high-resolution trajectories",
+      "url": "https://arxiv.org/abs/2602.22019v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 15.4,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.350000000000001
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.18592v1",
+      "title": "A Roof Over Risk: A House Price-at-Risk Framework for Hungary",
+      "url": "https://arxiv.org/abs/2602.18592v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.3,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.8,
+        "novelty": 2.8,
+        "weighted_total": 15.3
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.19453v1",
+      "title": "Emergence of opinion splits in the Sznajd model with latency",
+      "url": "https://arxiv.org/abs/2602.19453v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 15.3,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.3,
+        "novelty": 2.8,
+        "weighted_total": 15.3
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.3/5)"
+    },
+    {
+      "id": "2602.23315v1",
+      "title": "Invariant Transformation and Resampling based Epistemic-Uncertainty Reduction",
+      "url": "https://arxiv.org/abs/2602.23315v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 15.2,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.225
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.23232v1",
+      "title": "ReCoN-Ipsundrum: An Inspectable Recurrent Persistence Loop Agent with Affect-Coupled Control and Mechanism-Linked Consciousness Indicator Assays",
+      "url": "https://arxiv.org/abs/2602.23232v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 15.2,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 15.225
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.04058v1",
+      "title": "RareCollab -- An Agentic System Diagnosing Mendelian Disorders with Integrated Phenotypic and Molecular Evidence",
+      "url": "https://arxiv.org/abs/2602.04058v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 15.124999999999998
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.20856v1",
+      "title": "Stochastic Discount Factors with Cross-Asset Spillovers",
+      "url": "https://arxiv.org/abs/2602.20856v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.124999999999998
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5) [benchmark/SoTA]"
+    },
+    {
+      "id": "2602.19740v1",
+      "title": "Volatility Spillovers in China's Real Estate Crisis: A Network Approach",
+      "url": "https://arxiv.org/abs/2602.19740v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.124999999999998
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5) [ethics/policy]"
+    },
+    {
+      "id": "2602.23321v1",
+      "title": "Deep ensemble graph neural networks for probabilistic cosmic-ray direction and energy reconstruction in autonomous radio arrays",
+      "url": "https://arxiv.org/abs/2602.23321v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.23167v1",
+      "title": "SettleFL: Trustless and Scalable Reward Settlement Protocol for Federated Learning on Permissionless Blockchains (Extended version)",
+      "url": "https://arxiv.org/abs/2602.23167v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.21994v1",
+      "title": "BEDCrypt: Privacy-preserving interval analytics with homomorphic encryption",
+      "url": "https://arxiv.org/abs/2602.21994v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.21462v1",
+      "title": "Effects of Training Data Quality on Classifier Performance",
+      "url": "https://arxiv.org/abs/2602.21462v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.06394v1",
+      "title": "Unlocking Noisy Real-World Corpora for Foundation Model Pre-Training via Quality-Aware Tokenization",
+      "url": "https://arxiv.org/abs/2602.06394v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.22364v1",
+      "title": "Spatiotemporal bursting in simulated cultures of cortical neurons",
+      "url": "https://arxiv.org/abs/2602.22364v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.15787v1",
+      "title": "Energy budgets govern synaptic precision and its regulation during plasticity",
+      "url": "https://arxiv.org/abs/2602.15787v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.21903v1",
+      "title": "Jackknife Inference for Fixed Effects Models",
+      "url": "https://arxiv.org/abs/2602.21903v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.20115v1",
+      "title": "Compound decisions and empirical Bayes via Bayesian nonparametrics",
+      "url": "https://arxiv.org/abs/2602.20115v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.16527v1",
+      "title": "Model selection confidence sets for time series models with applications to electricity load data",
+      "url": "https://arxiv.org/abs/2602.16527v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.15559v1",
+      "title": "Fixed-Horizon Self-Normalized Inference for Adaptive Experiments via Martingale AIPW/DML with Logged Propensities",
+      "url": "https://arxiv.org/abs/2602.15559v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.21961v1",
+      "title": "Robustness in sparse artificial neural networks trained with adaptive topology",
+      "url": "https://arxiv.org/abs/2602.21961v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.21369v1",
+      "title": "Structurally Conditioned Diffusion Reproduces Skills-Based Stratification",
+      "url": "https://arxiv.org/abs/2602.21369v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.20837v1",
+      "title": "Recurrent patterns of user behavior in different electoral campaigns: A Twitter analysis of the Spanish general elections of 2015 and 2016",
+      "url": "https://arxiv.org/abs/2602.20837v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 15.1,
+      "scores": {
+        "rigor": 4.0,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 15.05
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (4.0/5)"
+    },
+    {
+      "id": "2602.23335v1",
+      "title": "Understanding Usage and Engagement in AI-Powered Scientific Research Tools: The Asta Interaction Dataset",
+      "url": "https://arxiv.org/abs/2602.23335v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 14.924999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.23331v1",
+      "title": "Utilizing LLMs for Industrial Process Automation",
+      "url": "https://arxiv.org/abs/2602.23331v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 14.924999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.23302v1",
+      "title": "The logic of KM belief update is contained in the logic of AGM belief revision",
+      "url": "https://arxiv.org/abs/2602.23302v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 14.924999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.23239v1",
+      "title": "Agency and Architectural Limits: Why Optimization-Based Systems Cannot Be Norm-Responsive",
+      "url": "https://arxiv.org/abs/2602.23239v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 14.924999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.08280v1",
+      "title": "ClusterChirp: A GPU-accelerated Web Server for Natural Language-Guided Interactive Visualization and Analysis of Large Omics Data",
+      "url": "https://arxiv.org/abs/2602.08280v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 14.924999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.03343v1",
+      "title": "MARADONER: Motif Activity Response Analysis Done Right",
+      "url": "https://arxiv.org/abs/2602.03343v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 14.924999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.18715v1",
+      "title": "A Data-Driven Method to Map the Functional Organisation of Human Brain White Matter",
+      "url": "https://arxiv.org/abs/2602.18715v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 14.924999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.19154v1",
+      "title": "Demand estimation without outside good shares",
+      "url": "https://arxiv.org/abs/2602.19154v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 14.924999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.16733v1",
+      "title": "Scaling Reproducibility: An AI-Assisted Workflow for Large-Scale Reanalysis",
+      "url": "https://arxiv.org/abs/2602.16733v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 14.924999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.22563v1",
+      "title": "The Swarm Intelligence Freeway-Urban Trajectories (SWIFTraj) Dataset - Part I: Dataset Description and Applications",
+      "url": "https://arxiv.org/abs/2602.22563v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 3.0,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 14.924999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); cross-domain potential — sparks interest outside its field (3.0/5)"
+    },
+    {
+      "id": "2602.21491v1",
+      "title": "Modeling plant disease spread via high-resolution human mobility networks",
+      "url": "https://arxiv.org/abs/2602.21491v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 14.924999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.20821v1",
+      "title": "Relationship between ideology and language in the Catalan independence context",
+      "url": "https://arxiv.org/abs/2602.20821v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 3.0,
+        "novelty": 2.8,
+        "weighted_total": 14.924999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); discussion trigger — likely to generate substantive replies (3.0/5)"
+    },
+    {
+      "id": "2602.23248v1",
+      "title": "Mitigating Legibility Tax with Decoupled Prover-Verifier Games",
+      "url": "https://arxiv.org/abs/2602.23248v1",
+      "source_id": "arxiv_cs_AI",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 14.899999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.23188v1",
+      "title": "Efficient Real-Time Adaptation of ROMs for Unsteady Flows Using Data Assimilation",
+      "url": "https://arxiv.org/abs/2602.23188v1",
+      "source_id": "arxiv_cs_LG",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 14.899999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.18401v1",
+      "title": "Leakage and Second-Order Dynamics Improve Hippocampal RNN Replay",
+      "url": "https://arxiv.org/abs/2602.18401v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 14.899999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.20936v1",
+      "title": "Empathy Modeling in Active Inference Agents for Perspective-Taking and Alignment",
+      "url": "https://arxiv.org/abs/2602.20936v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 14.899999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.18892v1",
+      "title": "Evolving scale-free networks and node-based random edge deletion",
+      "url": "https://arxiv.org/abs/2602.18892v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 14.9,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.3999999999999995,
+        "weighted_total": 14.899999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); novelty — new approach or first-of-kind (3.4/5)"
+    },
+    {
+      "id": "2602.22523v1",
+      "title": "Cognitive Models and AI Algorithms Provide Templates for Designing Language Agents",
+      "url": "https://arxiv.org/abs/2602.22523v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 14.7,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.8,
+        "novelty": 2.8,
+        "weighted_total": 14.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5)"
+    },
+    {
+      "id": "2602.15600v1",
+      "title": "The geometry of online conversations and the causal antecedents of conflictual discourse",
+      "url": "https://arxiv.org/abs/2602.15600v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 14.7,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.8,
+        "novelty": 2.8,
+        "weighted_total": 14.675
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5)"
+    },
+    {
+      "id": "2602.14843v1",
+      "title": "Evolutionarily Primitive Social Entities",
+      "url": "https://arxiv.org/abs/2602.14843v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 14.6,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 14.6
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.19645v1",
+      "title": "Pre-averaging estimators of the ex-post covariance matrix in noisy diffusion models with non-synchronous data",
+      "url": "https://arxiv.org/abs/2602.19645v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 14.6,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 14.6
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.16376v1",
+      "title": "Two-way Clustering Robust Variance Estimator in Quantile Regression Models",
+      "url": "https://arxiv.org/abs/2602.16376v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 14.6,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 14.6
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.22350v1",
+      "title": "Engineered Simultaneity: The Physical Impossibility of Consolidated Price Discovery Across Spacelike-Separated Exchanges",
+      "url": "https://arxiv.org/abs/2602.22350v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 14.6,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 3.0999999999999996,
+        "weighted_total": 14.6
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5); novelty — new approach or first-of-kind (3.1/5)"
+    },
+    {
+      "id": "2602.17532v1",
+      "title": "Systematic Evaluation of Single-Cell Foundation Model Interpretability Reveals Attention Captures Co-Expression Rather Than Unique Regulatory Signal",
+      "url": "https://arxiv.org/abs/2602.17532v1",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 14.3,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 14.299999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5)"
+    },
+    {
+      "id": "2602.09649v2",
+      "title": "Population-scale Ancestral Recombination Graphs with tskit 1.0",
+      "url": "https://arxiv.org/abs/2602.09649v2",
+      "source_id": "arxiv_q-bio_GN",
+      "weighted_total": 14.3,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 14.299999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5)"
+    },
+    {
+      "id": "2602.19023v1",
+      "title": "Critical Scaling and Metabolic Regulation in a Ginzburg--Landau Theory of Cognitive Dynamics",
+      "url": "https://arxiv.org/abs/2602.19023v1",
+      "source_id": "arxiv_q-bio_NC",
+      "weighted_total": 14.3,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 14.299999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5)"
+    },
+    {
+      "id": "2602.19287v1",
+      "title": "Asymptotic theory of range-based multipower variation",
+      "url": "https://arxiv.org/abs/2602.19287v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 14.3,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 14.299999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5)"
+    },
+    {
+      "id": "2602.17052v1",
+      "title": "Generative modeling for the bootstrap",
+      "url": "https://arxiv.org/abs/2602.17052v1",
+      "source_id": "arxiv_econ_EM",
+      "weighted_total": 14.3,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 14.299999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5)"
+    },
+    {
+      "id": "2602.23093v1",
+      "title": "Three AI-agents walk into a bar . . . . `Lord of the Flies' tribalism emerges among smart AI-Agents",
+      "url": "https://arxiv.org/abs/2602.23093v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 14.3,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 14.299999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5)"
+    },
+    {
+      "id": "2602.21727v1",
+      "title": "On the equivalence between nonlinear graph-based dynamics and linear dynamics on higher-order networks",
+      "url": "https://arxiv.org/abs/2602.21727v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 14.3,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 14.299999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5)"
+    },
+    {
+      "id": "2602.20713v1",
+      "title": "Modeling financial transactions via random walks on temporal networks",
+      "url": "https://arxiv.org/abs/2602.20713v1",
+      "source_id": "arxiv_physics_soc-ph",
+      "weighted_total": 14.3,
+      "scores": {
+        "rigor": 3.5,
+        "cross_domain": 2.5,
+        "discussion_trigger": 2.5,
+        "novelty": 2.8,
+        "weighted_total": 14.299999999999999
+      },
+      "why_accepted": "strong rigor — clear methods, evidence & limitations (3.5/5)"
+    }
+  ],
+  "rejected": [],
+  "summary": {
+    "ingested_count": 198,
+    "accepted_count": 198,
+    "rejected_count": 0
+  }
+}

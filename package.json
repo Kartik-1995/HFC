@@ -1,0 +1,14 @@
+{
+  "name": "hfc-research-intelligence-engine",
+  "private": true,
+  "scripts": {
+    "dev": "bash scripts/run-dev.sh",
+    "dev:api": "bash scripts/run-api.sh",
+    "dev:web": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "install:all": "npm install && npm install --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
