@@ -97,7 +97,7 @@ def _heuristic_rigor(summary: str, publication_type: str) -> float:
     if "limitation" in summary.lower() or "conclusion" in summary.lower():
         score += 0.5
     if publication_type == "preprint":
-        score += 0.5  # arXiv preprints are often substantive
+        score += 0.2  # reduced from 0.5 — let blogs/company posts compete more fairly
     return min(5.0, score)
 
 
@@ -137,7 +137,7 @@ def _heuristic_novelty(summary: str, publication_type: str) -> float:
         if w in s:
             score += 0.3
     if publication_type == "preprint":
-        score += 0.3
+        score += 0.1  # reduced from 0.3 — level the playing field vs blogs
     return min(5.0, score)
 
 

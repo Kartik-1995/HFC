@@ -6,6 +6,7 @@ Oscar approves → Slack post. Engagement loop runs separately (e.g. daily).
 import sys
 import os
 import json
+import logging
 from datetime import datetime, timedelta, timezone
 from typing import List, Optional
 
@@ -13,6 +14,13 @@ from typing import List, Optional
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s %(levelname)s %(name)s — %(message)s",
+    datefmt="%Y-%m-%dT%H:%M:%S",
+)
+logger = logging.getLogger(__name__)
 
 from src.ingestion import ingest_from_registry, ContentItem, default_registry
 from src.scoring import passes_threshold, rejection_reason, MIN_WEIGHTED_TOTAL, MIN_CROSS_DOMAIN, QUALITY_THROTTLE_TOTAL
@@ -139,15 +147,33 @@ def _write_sourcing_log(
         json.dump(payload, f, indent=2, ensure_ascii=False)
 
 
+def _pick_with_source_cap(scored_list: list, n: int, max_per_source: int = 2) -> list:
+    """Pick top n items by score, capping any single source_id at max_per_source."""
+    counts: dict = {}
+    result = []
+    for entry in scored_list:
+        sid = entry[0].source_id
+        if counts.get(sid, 0) >= max_per_source:
+            continue
+        result.append(entry)
+        counts[sid] = counts.get(sid, 0) + 1
+        if len(result) >= n:
+            break
+    return result
+
+
 def run_pipeline_candidates(
     config=None,
     engagement_store=None,
     max_candidates=10,
-    max_preprint_in_list=5,
+    max_preprint_in_list=4,
+    max_per_source=2,
 ):
     """
     Ingest + score. Return top N articles by score with source diversity:
-    at most max_preprint_in_list from arXiv/preprints, rest from blogs/social so the list isn't only papers.
+    - At most max_preprint_in_list from arXiv/preprints (was 5, now 4 to give more room for blogs).
+    - Remaining slots filled from blogs/social/podcasts, capped to max_per_source per source_id.
+    - Within "others": at least 1 blog, 1 social, 1 podcast when available; rest by score.
     Items below threshold are still included, with above_threshold=False.
     """
     config = config or Config.from_env()
@@ -159,6 +185,22 @@ def run_pipeline_candidates(
         linkedin_max=getattr(config, "linkedin_max_per_source", 20),
         twitter_max=getattr(config, "twitter_max_per_source", 15),
     )
+    # Surface per-source ingestion stats to the log
+    try:
+        from src.ingestion.pipeline import INGESTION_REPORT_PATH
+        if os.path.isfile(INGESTION_REPORT_PATH):
+            with open(INGESTION_REPORT_PATH) as _f:
+                _report = json.load(_f)
+            zero = _report.get("zero_item_sources", [])
+            logger.info(
+                "Ingestion complete: %d total items from %d sources. Zero-item sources: %s",
+                _report.get("total_items", 0),
+                len(_report.get("sources", {})),
+                zero or "none",
+            )
+    except Exception:
+        pass
+
     # Merge user-submitted articles (pending) into the pool
     try:
         submission_store = SubmissionStore()
@@ -190,14 +232,50 @@ def run_pipeline_candidates(
 
     scored.sort(key=lambda x: x[2], reverse=True)
     _write_sourcing_log(items, scored)
-    # Diversity: cap preprints so blogs/social appear (scoring favors preprints)
+
+    # --- Diversity selection ---
+    # 1. Preprints (arXiv): capped at max_preprint_in_list, with per-source cap
     preprints = [t for t in scored if t[0].publication_type == "preprint"]
-    others = [t for t in scored if t[0].publication_type != "preprint"]
     n_pre = min(max_preprint_in_list, len(preprints))
-    n_other = max_candidates - n_pre
-    mixed = list(preprints[:n_pre]) + list(others[:n_other])
+    selected_pre = _pick_with_source_cap(preprints, n_pre, max_per_source=max_per_source)
+
+    # 2. Others: blogs, social, podcasts — stratified so at least one from each type when available
+    others = [t for t in scored if t[0].publication_type != "preprint"]
+    blogs = [t for t in others if t[0].publication_type == "blog"]
+    social = [t for t in others if t[0].publication_type == "social"]
+    podcasts = [t for t in others if t[0].publication_type == "podcast"]
+    rest = [t for t in others if t[0].publication_type not in ("blog", "social", "podcast")]
+
+    n_other = max_candidates - len(selected_pre)
+
+    # Reserve 1 slot per type (blog, social, podcast) if available, then fill remainder by score
+    guaranteed: list = []
+    seen_in_guaranteed: set = set()
+    for type_list in (blogs, social, podcasts):
+        best = next((t for t in type_list if t[0].id not in seen_in_guaranteed), None)
+        if best:
+            guaranteed.append(best)
+            seen_in_guaranteed.add(best[0].id)
+
+    # Fill remaining "other" slots from all others (excluding already guaranteed), with per-source cap
+    remaining_pool = [t for t in others if t[0].id not in seen_in_guaranteed]
+    n_fill = max(0, n_other - len(guaranteed))
+    fill = _pick_with_source_cap(remaining_pool, n_fill, max_per_source=max_per_source)
+
+    selected_other = (guaranteed + fill)[:n_other]
+
+    mixed = selected_pre + selected_other
     mixed.sort(key=lambda x: x[2], reverse=True)
     selected = mixed[:max_candidates]
+
+    logger.info(
+        "Candidate selection: %d preprints, %d blogs/social/podcasts (from %d others pool). "
+        "Guaranteed types: %s.",
+        len(selected_pre),
+        len(selected_other),
+        len(others),
+        ", ".join(t[0].publication_type for t in guaranteed) or "none",
+    )
 
     candidates = []
     reg = default_registry()
